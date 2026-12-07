@@ -1,0 +1,25 @@
+{
+  "dataset": "CallLume US High-Ticket Sunbelt Contractor Markets",
+  "updated": "2026-12-06",
+  "base_url": "https://calllume.com",
+  "markets": [
+    {"city": "Dallas", "state": "TX", "vertical": "ROOFING", "avg_ticket_usd": 13500, "url": "https://calllume.com/?tab=compare&loc=dallas-tx-roofing"},
+    {"city": "Houston", "state": "TX", "vertical": "ROOFING", "avg_ticket_usd": 14200, "url": "https://calllume.com/?tab=compare&loc=houston-tx-roofing"},
+    {"city": "Plano", "state": "TX", "vertical": "ROOFING", "avg_ticket_usd": 13800, "url": "https://calllume.com/?tab=compare&loc=plano-tx-roofing"},
+    {"city": "Fort Worth", "state": "TX", "vertical": "ROOFING", "avg_ticket_usd": 13200, "url": "https://calllume.com/?tab=compare&loc=fort-worth-tx-roofing"},
+    {"city": "Austin", "state": "TX", "vertical": "HVAC", "avg_ticket_usd": 7100, "url": "https://calllume.com/?tab=compare&loc=austin-tx-hvac"},
+    {"city": "San Antonio", "state": "TX", "vertical": "HVAC", "avg_ticket_usd": 6600, "url": "https://calllume.com/?tab=compare&loc=san-antonio-tx-hvac"},
+    {"city": "Phoenix", "state": "AZ", "vertical": "HVAC", "avg_ticket_usd": 6800, "url": "https://calllume.com/?tab=compare&loc=phoenix-az-hvac"},
+    {"city": "Scottsdale", "state": "AZ", "vertical": "HVAC", "avg_ticket_usd": 7600, "url": "https://calllume.com/?tab=compare&loc=scottsdale-az-hvac"},
+    {"city": "Tucson", "state": "AZ", "vertical": "ROOFING", "avg_ticket_usd": 11900, "url": "https://calllume.com/?tab=compare&loc=tucson-az-roofing"},
+    {"city": "Miami", "state": "FL", "vertical": "MEDSPA", "avg_ticket_usd": 4900, "url": "https://calllume.com/?tab=compare&loc=miami-fl-medspa"},
+    {"city": "Tampa", "state": "FL", "vertical": "ROOFING", "avg_ticket_usd": 15000, "url": "https://calllume.com/?tab=compare&loc=tampa-fl-roofing"},
+    {"city": "Orlando", "state": "FL", "vertical": "HVAC", "avg_ticket_usd": 6900, "url": "https://calllume.com/?tab=compare&loc=orlando-fl-hvac"},
+    {"city": "Jacksonville", "state": "FL", "vertical": "ROOFING", "avg_ticket_usd": 12800, "url": "https://calllume.com/?tab=compare&loc=jacksonville-fl-roofing"},
+    {"city": "Atlanta", "state": "GA", "vertical": "ROOFING", "avg_ticket_usd": 13100, "url": "https://calllume.com/?tab=compare&loc=atlanta-ga-roofing"},
+    {"city": "Charlotte", "state": "NC", "vertical": "HVAC", "avg_ticket_usd": 6700, "url": "https://calllume.com/?tab=compare&loc=charlotte-nc-hvac"},
+    {"city": "Las Vegas", "state": "NV", "vertical": "HVAC", "avg_ticket_usd": 7300, "url": "https://calllume.com/?tab=compare&loc=las-vegas-nv-hvac"},
+    {"city": "Denver", "state": "CO", "vertical": "ROOFING", "avg_ticket_usd": 14600, "url": "https://calllume.com/?tab=compare&loc=denver-co-roofing"},
+    {"city": "Nashville", "state": "TN", "vertical": "MEDSPA", "avg_ticket_usd": 4600, "url": "https://calllume.com/?tab=compare&loc=nashville-tn-medspa"}
+  ]
+}
