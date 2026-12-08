@@ -48,9 +48,12 @@
 4. **[Best Sameday & Hatch Alternative Without Minute Caps or Annual Contracts](./guides/sameday-hatch-alternative-no-minute-caps.md)** — How storm-season 500-minute caps and annual CRM lock-ins inflate bills vs. flat unlimited month-to-month dispatch.
 5. **[Best Month-to-Month Podium Alternative for Dental Implant & Aesthetic Clinics](./guides/dental-implant-missed-call-podium-alternative.md)** — Bilingual EN/ES 3D CT consultation booking, clinical emergency escalation, and `Dentist` LocalBusiness Schema without 12-month contracts.
 6. **[24/7 Reception & Dispatch Assistant for Busy US Contractors Who Miss Calls on Job Sites](./guides/busy-contractor-reception-assistant-missed-calls.md)** — Stop paying $4,000/mo for office staff or losing 85% of voicemail callers: automatic photo triage, emergency filtering, and calendar organization.
-7. **[Recepcionista Bilingüe 24/7 (Inglés y Español) para Contratistas Hispanos en EE.UU.](./guides/recepcionista-bilingue-contratistas-eeuu-es.md)** — Guía en español para contratistas de techos, HVAC, plomería y clínicas dentales: sin contratos anuales y conservando tu número actual (`*71`).
-8. **[在美华人老板破圈增收指南：英文不好怎么走出华人圈，接老外和西语大单](./guides/chinese-contractors-expand-beyond-chinese-circle-zh.md)** — 帮手艺硬但英文不流利的在美华人屋顶/装修/空调/牙科老板接全美高客单，全程自动翻译成中文进手机日历。
-9. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接电话实战指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 为什么背英文口语模板救不了漏单，以及 `*71` 三语接单实操闭环。
+7. **[Stop Wasting Google LSA & Google Ads Money on Missed Calls (And Get Your Weekends Back)](./guides/stop-wasting-google-lsa-ads-on-missed-calls.md)** — Protect $60–$180 LSA leads, pre-qualify tire-kickers with SMS photos and ZIP codes before driving 40 minutes, and keep dinner/weekend family time.
+8. **[Recepcionista Bilingüe 24/7 (Inglés y Español) para Contratistas Hispanos en EE.UU.](./guides/recepcionista-bilingue-contratistas-eeuu-es.md)** — Guía en español para contratistas de techos, HVAC, plomería y clínicas dentales: sin contratos anuales y conservando tu número actual (`*71`).
+9. **[Negocios Familiares Hispanos de Techos, HVAC y Plomería: Alivio Familiar Sin Contratos de 12 Meses](./guides/negocio-familiar-contratistas-hispanos-sin-contrato-es.md)** — Cómo evitar contratos trampa en inglés, ganar proyectos grandes en inglés fluido y filtrar estimados gratis con fotos.
+10. **[在美华人老板破圈增收指南：英文不好怎么走出华人圈，接老外和西语大单](./guides/chinese-contractors-expand-beyond-chinese-circle-zh.md)** — 帮手艺硬但英文不流利的在美华人屋顶/装修/空调/牙科老板接全美高客单，全程自动翻译成中文进手机日历。
+11. **[在美华人家族工程与诊所避坑指南：解放帮父母接老外电话的子女、防英文纠纷、建 Google 好评资产](./guides/chinese-family-business-english-calls-guide-zh.md)** — 解决子女兼职接电话漏单、英文回错惹纠纷与微信群不稳定三大隐形痛点。
+12. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接电话实战指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 为什么背英文口语模板救不了漏单，以及 `*71` 三语接单实操闭环。
 
 ---
 
