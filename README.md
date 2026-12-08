@@ -46,7 +46,8 @@
 2. **[Flat-Rate Alternative to Smith.ai & Ruby Answering Services](./guides/smith-ai-flat-rate-alternative.md)** — Why 30-call starter caps, `$11.50/call` overages, and Angi/robocall spam drain contractor budgets, and how flat unlimited dispatch solves storm surges.
 3. **[Missed-Call Text-Back Playbook for Roofing & HVAC Contractors](./guides/missed-call-text-back-roofing-hvac.md)** — Complete Verizon / AT&T / T-Mobile `*71` forwarding codes, proven high-converting text-back & 10-minute follow-up scripts, and trade price guardrails.
 4. **[Best Sameday & Hatch Alternative Without Minute Caps or Annual Contracts](./guides/sameday-hatch-alternative-no-minute-caps.md)** — How storm-season 500-minute caps and annual CRM lock-ins inflate bills vs. flat unlimited month-to-month dispatch.
-5. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接单指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 解决“手艺顶尖却漏接老外英文/西语大单”：地道英西双语 3 秒接单 + 自动翻译成中文发老板手机与日历。
+5. **[Best Month-to-Month Podium Alternative for Dental Implant & Aesthetic Clinics](./guides/dental-implant-missed-call-podium-alternative.md)** — Bilingual EN/ES 3D CT consultation booking, clinical emergency escalation, and `Dentist` LocalBusiness Schema without 12-month contracts.
+6. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接单指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 解决“手艺顶尖却漏接老外英文/西语大单”：地道英西双语 3 秒接单 + 自动翻译成中文发老板手机与日历。
 
 ---
 
