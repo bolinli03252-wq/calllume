@@ -47,7 +47,10 @@
 3. **[Missed-Call Text-Back Playbook for Roofing & HVAC Contractors](./guides/missed-call-text-back-roofing-hvac.md)** — Complete Verizon / AT&T / T-Mobile `*71` forwarding codes, proven high-converting text-back & 10-minute follow-up scripts, and trade price guardrails.
 4. **[Best Sameday & Hatch Alternative Without Minute Caps or Annual Contracts](./guides/sameday-hatch-alternative-no-minute-caps.md)** — How storm-season 500-minute caps and annual CRM lock-ins inflate bills vs. flat unlimited month-to-month dispatch.
 5. **[Best Month-to-Month Podium Alternative for Dental Implant & Aesthetic Clinics](./guides/dental-implant-missed-call-podium-alternative.md)** — Bilingual EN/ES 3D CT consultation booking, clinical emergency escalation, and `Dentist` LocalBusiness Schema without 12-month contracts.
-6. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接单指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 解决“手艺顶尖却漏接老外英文/西语大单”：地道英西双语 3 秒接单 + 自动翻译成中文发老板手机与日历。
+6. **[24/7 Reception & Dispatch Assistant for Busy US Contractors Who Miss Calls on Job Sites](./guides/busy-contractor-reception-assistant-missed-calls.md)** — Stop paying $4,000/mo for office staff or losing 85% of voicemail callers: automatic photo triage, emergency filtering, and calendar organization.
+7. **[Recepcionista Bilingüe 24/7 (Inglés y Español) para Contratistas Hispanos en EE.UU.](./guides/recepcionista-bilingue-contratistas-eeuu-es.md)** — Guía en español para contratistas de techos, HVAC, plomería y clínicas dentales: sin contratos anuales y conservando tu número actual (`*71`).
+8. **[在美华人老板破圈增收指南：英文不好怎么走出华人圈，接老外和西语大单](./guides/chinese-contractors-expand-beyond-chinese-circle-zh.md)** — 帮手艺硬但英文不流利的在美华人屋顶/装修/空调/牙科老板接全美高客单，全程自动翻译成中文进手机日历。
+9. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接电话实战指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 为什么背英文口语模板救不了漏单，以及 `*71` 三语接单实操闭环。
 
 ---
 
