@@ -51,11 +51,12 @@
 7. **[Stop Wasting Google LSA & Google Ads Money on Missed Calls (And Get Your Weekends Back)](./guides/stop-wasting-google-lsa-ads-on-missed-calls.md)** — Protect $60–$180 LSA leads, pre-qualify tire-kickers with SMS photos and ZIP codes before driving 40 minutes, and keep dinner/weekend family time.
 8. **[Texas & Front Range Hail-Season Missed-Call Dispatch Guide for Roofing Contractors](./guides/texas-hail-storm-roofing-missed-call-dispatch.md)** — Flat unlimited storm-surge call & SMS photo triage for Dallas, Houston, Plano, Fort Worth, and Denver roofers (zero minute caps or annual contracts).
 9. **[110°F Heatwave Emergency HVAC Missed-Call Dispatch Guide (Phoenix, Scottsdale, Las Vegas & Austin)](./guides/phoenix-las-vegas-austin-heatwave-hvac-dispatch.md)** — Zero minute-cap emergency no-cool triage, gas/electrical hazard escalation, thermostat photo capture, and `HVACBusiness` JSON-LD schema.
-10. **[Recepcionista Bilingüe 24/7 (Inglés y Español) para Contratistas Hispanos en EE.UU.](./guides/recepcionista-bilingue-contratistas-eeuu-es.md)** — Guía en español para contratistas de techos, HVAC, plomería y clínicas dentales: sin contratos anuales y conservando tu número actual (`*71`).
-11. **[Negocios Familiares Hispanos de Techos, HVAC y Plomería: Alivio Familiar Sin Contratos de 12 Meses](./guides/negocio-familiar-contratistas-hispanos-sin-contrato-es.md)** — Cómo evitar contratos trampa en inglés, ganar proyectos grandes en inglés fluido y filtrar estimados gratis con fotos.
-12. **[在美华人老板破圈增收指南：英文不好怎么走出华人圈，接老外和西语大单](./guides/chinese-contractors-expand-beyond-chinese-circle-zh.md)** — 帮手艺硬但英文不流利的在美华人屋顶/装修/空调/牙科老板接全美高客单，全程自动翻译成中文进手机日历。
-13. **[在美华人家族工程与诊所避坑指南：解放帮父母接老外电话的子女、防英文纠纷、建 Google 好评资产](./guides/chinese-family-business-english-calls-guide-zh.md)** — 解决子女兼职接电话漏单、英文回错惹纠纷与微信群不稳定三大隐形痛点。
-14. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接电话实战指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 为什么背英文口语模板救不了漏单，以及 `*71` 三语接单实操闭环。
+10. **[How Roofing, HVAC & Dental Shops Rank Top 3 on Google Maps With 5-Star Reviews & Local Schema (Without Podium)](./guides/google-maps-local-pack-5-star-reviews-without-podium.md)** — Automated post-job keyword-guided review SMS templates plus `RoofingContractor` / `HVACBusiness` / `Dentist` JSON-LD schema without 12-month contracts.
+11. **[Recepcionista Bilingüe 24/7 (Inglés y Español) para Contratistas Hispanos en EE.UU.](./guides/recepcionista-bilingue-contratistas-eeuu-es.md)** — Guía en español para contratistas de techos, HVAC, plomería y clínicas dentales: sin contratos anuales y conservando tu número actual (`*71`).
+12. **[Negocios Familiares Hispanos de Techos, HVAC y Plomería: Alivio Familiar Sin Contratos de 12 Meses](./guides/negocio-familiar-contratistas-hispanos-sin-contrato-es.md)** — Cómo evitar contratos trampa en inglés, ganar proyectos grandes en inglés fluido y filtrar estimados gratis con fotos.
+13. **[在美华人老板破圈增收指南：英文不好怎么走出华人圈，接老外和西语大单](./guides/chinese-contractors-expand-beyond-chinese-circle-zh.md)** — 帮手艺硬但英文不流利的在美华人屋顶/装修/空调/牙科老板接全美高客单，全程自动翻译成中文进手机日历。
+14. **[在美华人家族工程与诊所避坑指南：解放帮父母接老外电话的子女、防英文纠纷、建 Google 好评资产](./guides/chinese-family-business-english-calls-guide-zh.md)** — 解决子女兼职接电话漏单、英文回错惹纠纷与微信群不稳定三大隐形痛点。
+15. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接电话实战指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 为什么背英文口语模板救不了漏单，以及 `*71` 三语接单实操闭环。
 
 ---
 
