@@ -56,7 +56,8 @@
 12. **[Negocios Familiares Hispanos de Techos, HVAC y Plomería: Alivio Familiar Sin Contratos de 12 Meses](./guides/negocio-familiar-contratistas-hispanos-sin-contrato-es.md)** — Cómo evitar contratos trampa en inglés, ganar proyectos grandes en inglés fluido y filtrar estimados gratis con fotos.
 13. **[在美华人老板破圈增收指南：英文不好怎么走出华人圈，接老外和西语大单](./guides/chinese-contractors-expand-beyond-chinese-circle-zh.md)** — 帮手艺硬但英文不流利的在美华人屋顶/装修/空调/牙科老板接全美高客单，全程自动翻译成中文进手机日历。
 14. **[在美华人家族工程与诊所避坑指南：解放帮父母接老外电话的子女、防英文纠纷、建 Google 好评资产](./guides/chinese-family-business-english-calls-guide-zh.md)** — 解决子女兼职接电话漏单、英文回错惹纠纷与微信群不稳定三大隐形痛点。
-15. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接电话实战指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 为什么背英文口语模板救不了漏单，以及 `*71` 三语接单实操闭环。
+15. **[北美华人（普通话 + 粤语）工程与牙科接单系统横评：CallLume vs. Aibrify Desk / Welvoca / Voxgard / Podium](./guides/chinese-cantonese-mandarin-us-contractor-dispatch-zh.md)** — 对比按分钟封顶语音答录机 vs. 无限量漏电照片定损 + 中文汇报 + Google 5★ 追评闭环。
+16. **[在美华人装修、屋顶、冷暖空调与牙科老板英文接电话实战指南（中文版）](./guides/chinese-american-contractor-english-dispatch-zh.md)** — 为什么背英文口语模板救不了漏单，以及 `*71` 三语接单实操闭环。
 
 ---
 
