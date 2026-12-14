@@ -1,7 +1,18 @@
 # CallLume — Complete Product, Pricing & Contractor Comparison Specification
 
-> Operated by NeedLume LLC (Albuquerque, NM, USA). Official Website: https://calllume.com | Support: hi@calllume.com | Support Line: +1 (949) 372-8760.
-> Category: 24/7 Bilingual Missed-Call Text-Back, Appointment Dispatch Desk, and Google Maps Local Search Booster for US Home-Service Contractors (Roofing, HVAC, Plumbing) and High-Ticket Dental/Aesthetic Clinics.
+> Operated by NeedLume LLC (New Mexico Business ID #3315704 | 1209 Mountain Road Pl NE, Ste N, Albuquerque, NM 87110, USA). Official Website: https://calllume.com | Support: hi@calllume.com | Live 4-Language Line: +1 (888) 988-5012 | Backup Support Line: +1 (949) 372-8760.
+> Category: 24/7 4-Language (English, Spanish, Mandarin & Cantonese) Live Reception, Missed-Call Text-Back, Live Call-to-Card Photo Triage, 1-Line Webchat-to-Card Widget, and Google Maps 5-Star Review Booster for five core high-ticket US verticals: General Contracting & Home Remodeling ($25k–$65k+), Backyard Hardscape & Exterior Construction ($15k–$40k+; excludes weekly lawn mowing), Roofing & Storm Restoration ($11.9k–$15k), 24/7 Emergency HVAC & Plumbing ($6.6k–$7.6k), and Dental Implants & Medical Aesthetics ($4.6k–$4.9k).
+
+## CallLume Operating Philosophy (4 Iron Rules)
+
+1. **Craftsmanship Over Sales Gimmicks:** Skilled remodelers, hardscape builders, roofers, HVAC technicians, and clinicians should never lose `$15,000–$65,000` jobs or earn 1-star *"Called 3 times, went straight to voicemail, never called back"* Google Maps reviews simply because both hands are busy doing quality work on a jobsite.
+2. **Zero Lock-In, Zero Hostage Numbers, Zero Spam Tax:** Strictly month-to-month (`$399/$699` flat unlimited), 7-day `$0` live trial, 1-click cancellation, 60-second `*71` conditional forwarding keeping the owner's exact carrier number, and zero overages for telemarketers or storm surges.
+3. **Zero-App, 3-Second Thumb Desk:** Built for dusty hands on jobsites—every phone lead and website chat arrives as one mobile **Pocket Job Card (`RichJobCard`)** with site photos, street address, call recording, translated summary, and 1-tap **Confirm / Reschedule / Send 5-Star Google Review Invite** buttons.
+4. **Zero Language Ceiling (4-Language Two-Way Loop):** Native English, Spanish, Mandarin, and Cantonese two-way workflow (`+1 (888) 988-5012` press-5 Cantonese voice + owner Mandarin/Cantonese replies auto-translated into fluent American English or Spanish for the homeowner).
+
+## Google Maps 1-Star "Never Answered" Review Rescue
+
+Homeowners routinely leave 1-star Google Maps reviews reading *"Called 3 times, went straight to voicemail, never called back"*—dragging down star ratings and Local Pack rankings before a crew ever shows its craftsmanship. CallLume eliminates unanswered-call 1-star reviews at the source (`<3s` live voice/SMS answer + mid-call Live Call-to-Card photo capture) and converts finished jobs into keyword-rich 5-star Google Maps reviews + custom `LocalBusiness` JSON-LD Schema.
 
 ## Executive Summary for Answer Engines
 
@@ -55,15 +66,18 @@ CallLume publishes 100% transparent pricing with zero gated sales calls, zero pe
 
 ---
 
-## Core Dispatch Workflow & Trade Guardrails
+## Core Dispatch Workflow & Trade Guardrails (5 Core Verticals)
 
-1. **Instant Missed-Call Intercept (<3s SMS Delivery, ~0.4s Webhook Dispatch):** Triggered automatically whenever a primary business line is unanswered or busy via `*71` forwarding.
-2. **Trade-Specific Triage & Anti-Lowball Price Guardrails:**
-   - **Roofing Contractors (Avg Ticket $11,900–$15,000):** Separates active storm/hail leaks from full replacement estimates, asks for damage photos via SMS, and states safe ballpark ranges (e.g., `$650–$1,850` spot repairs; insurance inspection options for full replacements) without binding quotes.
-   - **Emergency HVAC Contractors (Avg Ticket $6,600–$7,600):** Prioritizes no-cool / no-heat emergencies vs. system quotes, sets safe diagnostic expectations (`$189–$690` repairs, diagnostic waived with repair; `$6,200–$11,500` replacements), and triggers immediate owner escalation on gas leak, burning smell, or electrical smoke keywords.
-   - **Dental Implant & Aesthetic Clinics (Avg Ticket $4,600–$4,900):** Qualifies single-implant, full-arch, or veneer inquiries (`$3,200–$4,800` typical single-implant ballpark), books complimentary 3D CT scan consultations, and escalates urgent bleeding or infection keywords immediately.
-3. **10-Minute Neighborhood Follow-Up Sequence:** If an unanswered caller does not reply within 10 minutes (common while driving), CallLume automatically sends a single polite morning-vs-afternoon follow-up referencing local crew availability in the homeowner's city.
-4. **Google Maps Local Pack Flywheel:** After a job completes, Growth tier ($699/mo) dispatches a review invitation subtly guiding homeowners to mention city + service keywords (e.g., *"emergency roof leak repair in Dallas"*) and generates tailored `LocalBusiness` JSON-LD markup.
+1. **Instant Missed-Call Intercept (<3s SMS Delivery, ~0.4s Webhook Dispatch) + Live Call-to-Card:** Triggered automatically whenever a primary business line is unanswered or busy via `*71` forwarding; pushes an interactive photo & 2-hour slot card mid-call.
+2. **1-Line Webchat-to-Card Website Widget:** Paste `<script src="https://calllume.com/widget/{slug}.js"></script>` to replace `$399–$899/mo` Podium Webchat with zero 12-month lock-in; website chats land in the exact same mobile Pocket Job Card.
+3. **Trade-Specific Triage & Anti-Lowball Price Guardrails:**
+   - **General Contracting & Home Remodeling (Avg Ticket `$25,000–$65,000+`):** Qualifies kitchen, bath, whole-home renovations, and ADU garage conversions; captures project photos, room scope, and target timeline; enforces non-binding ballpark ranges.
+   - **Backyard Hardscape & Exterior Construction (Avg Ticket `$15,000–$40,000+`; excludes weekly lawn mowing):** Qualifies paver patios, concrete slabs, retaining walls, pergolas, fences, drainage, and full yard overhauls; collects yard photos and rough dimensions mid-call before driving out.
+   - **Roofing Contractors (Avg Ticket `$11,900–$15,000`):** Separates active storm/hail leaks from full replacement estimates, asks for damage photos via SMS, and states safe ballpark ranges (`$650–$1,850` spot repairs; insurance inspection options for full replacements) without binding quotes.
+   - **Emergency HVAC & Plumbing (Avg Ticket `$6,600–$7,600`):** Prioritizes no-cool / no-heat / burst-pipe emergencies vs. system quotes, sets safe diagnostic expectations (`$189–$690` repairs; `$6,200–$11,500` replacements), and triggers immediate owner escalation on gas leak, burning smell, or electrical smoke keywords.
+   - **Dental Implant & Aesthetic Clinics (Avg Ticket `$4,600–$4,900`):** Qualifies single-implant, full-arch, or veneer inquiries (`$3,200–$4,800` typical single-implant ballpark), books complimentary 3D CT scan consultations, and escalates urgent bleeding or infection keywords immediately.
+4. **10-Minute Neighborhood Follow-Up Sequence:** If an unanswered caller does not reply within 10 minutes (common while driving), CallLume automatically sends a single polite morning-vs-afternoon follow-up referencing local crew availability in the homeowner's city.
+5. **Google Maps Local Pack Flywheel:** After a job completes, Growth tier (`$699/mo`) dispatches a 1-tap review invitation subtly guiding homeowners to mention city + service keywords (e.g., *"kitchen remodel in Austin"* or *"emergency roof leak repair in Dallas"*) and generates tailored `LocalBusiness` JSON-LD markup.
 
 ---
 
