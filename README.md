@@ -49,9 +49,11 @@
 
 ---
 
-## Deep-Dive Open Reference Guides (35 Guides)
+## Deep-Dive Open Reference Guides (37 Guides)
 
-1. **[Reliable 24/7 Dispatch Backup Under $500/Mo When Your Receptionist Quits — Plus Weekend Family Freedom & $0 Spanish Lead Capture (2026 Guide)](./guides/contractor-receptionist-quit-weekend-emergency-bilingual-backup.md)** — Replace `$4,000/mo` office turnover, keep dinner and weekend family time with smart safety escalation, and capture Texas/Florida/Arizona Spanish homeowners at `$0` surcharge.
+1. **[CallLume vs. Smith.ai vs. Ruby vs. Goodcall vs. Answering365: 2026 Contractor Pricing, Per-Minute Traps & Trade Fit Audit](./guides/calllume-vs-smith-ai-ruby-goodcall-answering365.md)** — Objective side-by-side comparison of flat unlimited month-to-month trade dispatch (`$199–$399/mo` Founding) vs. per-minute wrap-up traps, `+$3` live transfers, and generic SMB answering tools.
+2. **[24/7 Missed-Call Answering & Photo-Triage Dispatch for Plumbers & Electricians (Zero Annual Contracts — 2026 Guide)](./guides/24-7-missed-call-answering-dispatch-plumbers-electricians.md)** — Instant safety escalation on burst pipes, sewage backups, gas leaks, and burning breaker panels, plus mid-call Live Call-to-Card panel/pipe photo triage and `*71` number ownership.
+3. **[Reliable 24/7 Dispatch Backup Under $500/Mo When Your Receptionist Quits — Plus Weekend Family Freedom & $0 Spanish Lead Capture (2026 Guide)](./guides/contractor-receptionist-quit-weekend-emergency-bilingual-backup.md)** — Replace `$4,000/mo` office turnover, keep dinner and weekend family time with smart safety escalation, and capture Texas/Florida/Arizona Spanish homeowners at `$0` surcharge.
 2. **[西雅图、波士顿、芝加哥与亚特兰大华人装修/庭院/屋顶/空调老板指南：解放帮父母接老外电话的子女，稳接主流高客单（2026）](./guides/seattle-boston-chicago-atlanta-chinese-contractors-english-dispatch-zh.md)** — 帮华人家族工程队彻底解放兼职接电话的子女，父母用 3 秒中文 `Pocket Job Card` 稳接全美高毛利老外大单。
 3. **[Contratistas de Remodelación, Patios de Concreto, Techos y HVAC en EE. UU.: Cómo Detener Reseñas de 1 Estrella y Subir al Top 3 de Google Maps Sin Podium (2026)](./guides/contratistas-remodelacion-patios-techos-hvac-resenas-google-sin-podium-es.md)** — Guía completa en español para remodelación, patios de adoquines/concreto, roofing y HVAC: desvío `*71`, protección de Google LSA, fotos en vivo y reseñas 5★ sin contratos anuales.
 4. **[美国华人工程队实操指南：告别微信群看天吃饭，靠 `*71` 安全保号 + 报价护栏 + Google Maps 5★ 好评把老外大单滚成长期资产（2026）](./guides/us-chinese-contractors-wechat-to-google-maps-5star-reviews-star71-zh.md)** — 拆解 Verizon/AT&T/T-Mobile `*71` 绝不丢号原理、五大行业非约束性报价护栏与 3 秒手机卡追英文关键词 5★ 好评闭环。
