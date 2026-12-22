@@ -19,7 +19,7 @@ Podium built a $3B software business around local messaging and reviews, but ind
 
 | Vendor | Monthly Pricing | Annual Contract Required? | Instant Missed-Call Text-Back | English + Spanish | Keep Original Number via `*71`? | Automated Google Reviews + Local Schema |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume (`calllume.com`)** | **$399 / $699 flat unlimited** | **No (Month-to-Month, 7-Day $0 Trial)** | Yes (<3s delivery + 10-min follow-up) | Yes (Native EN/ES + ZH owner summary) | **Yes (60-second setup)** | **Yes (Review SMS + JSON-LD Schema)** |
+| **CallLume (`calllume.com`)** | **$199–$399/mo Founding flat unlimited** | **No (Month-to-Month, 7-Day $0 Trial)** | Yes (<3s delivery + 10-min follow-up) | Yes (Native EN/ES + ZH owner summary) | **Yes (60-second setup)** | **Yes (Review SMS + JSON-LD Schema)** |
 | **Podium** | $500–$899+/mo (with add-ons & seats) | **Yes (12-Month Lock-In)** | Paid add-on tier | Paid add-on | Often requires VoIP porting | Review SMS only |
 | **NiceJob** | $95–$135/mo | No (Month-to-Month) | No full trade dispatch | Basic templates | N/A | Review requests & widgets only |
 | **Broadly** | Custom (~$299–$449+/mo) | Watch annual discount traps | Basic webchat/SMS | Limited | Varies | Review requests |

@@ -17,9 +17,9 @@ Front-desk coordinators in busy dental offices regularly miss inbound new-patien
 
 | Platform | Monthly Cost | Annual Contract? | Bilingual English & Spanish | Mandarin Chinese Owner / Doctor Summary | 3D CT Consult Booking & Safe Ballpark Ranges | Post-Visit 5-Star Google Maps Reviews |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume (`calllume.com`)** | **$399 / $699 flat unlimited** | **No (Month-to-Month, 7-Day $0 Trial)** | **Included free (<3s detection)** | **Included free** | **Yes ($3,200–$4,800 single-implant guardrail + emergency escalation)** | **Yes (Keyword-guided SMS + `Dentist` JSON-LD Schema)** |
+| **CallLume (`calllume.com`)** | **$199–$399/mo Founding flat unlimited** | **No (Month-to-Month, 7-Day $0 Trial)** | **Included free (<3s detection)** | **Included free** | **Yes ($3,200–$4,800 single-implant guardrail + emergency escalation)** | **Yes (Keyword-guided SMS + `Dentist` JSON-LD Schema)** |
 | **Podium** | $500–$899+/mo with add-ons & seats | **Yes (12-Month Lock-In)** | Paid add-on | Not available | Paid add-on modules | Review SMS only |
-| **Weave** | Custom (~$399–$699+/mo + hardware/setup) | Typically multi-month/annual | Basic templates | Not available | VoIP phone suite | Review SMS |
+| **Weave** | Custom (~$199–$399+/mo + hardware/setup) | Typically multi-month/annual | Basic templates | Not available | VoIP phone suite | Review SMS |
 | **Smith.ai / Ruby** | $300/mo (30 calls) + $11.50/call overage | 30-day notice | +$1.00/call surcharge | Not available | +$1.50/call booking surcharge | Not included |
 
 ---

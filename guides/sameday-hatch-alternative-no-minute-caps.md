@@ -18,7 +18,7 @@ When hail hits North Texas or a 112°F heatwave hits Phoenix, inbound call volum
 
 | Platform | Real-World Monthly Cost | Minute or Caller Cap? | Annual Contract? | 10-Minute Silent-Caller Follow-Up | Damage Photo Triage & Trade Price Guardrails | Self-Serve No-Login Demo |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume (`calllume.com`)** | **$399 / $699 flat** | **No (Strictly Unlimited)** | **No (Month-to-Month, 7-Day $0 Trial)** | **Yes (Built-in morning/afternoon follow-up)** | **Yes (Roofing, HVAC, Dental)** | **Yes (15 seconds with your shop name)** |
+| **CallLume (`calllume.com`)** | **$199–$399/mo Founding flat** | **No (Strictly Unlimited)** | **No (Month-to-Month, 7-Day $0 Trial)** | **Yes (Built-in morning/afternoon follow-up)** | **Yes (Roofing, HVAC, Dental)** | **Yes (15 seconds with your shop name)** |
 | **Sameday** | $449 (500 min) – $789 (1,000 min) – $1,125+ | **Yes (Minute caps + overages)** | Varies by tier | Limited | Trade-focused voice | No (Mandatory sales demo) |
 | **Hatch** | $500+/mo (hidden platform + usage) | Usage-based messaging volume | **Yes (Mandatory annual)** | Yes (Requires CRM admin) | Manual templates | No (Mandatory sales demo) |
 | **Goodcall** | $79 – $299/mo + overages | **Yes (100 / 500 / 2,000 unique callers)** | Month-to-month (auto-upgrades) | No | No (General SMB reception) | Web form builder |

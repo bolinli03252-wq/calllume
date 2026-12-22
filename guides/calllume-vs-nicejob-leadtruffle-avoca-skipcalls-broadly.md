@@ -8,7 +8,7 @@
 
 | Platform | Real-World Monthly Cost | Contract / Hidden Friction | 24/7 Missed-Call SMS & Damage Photo Triage | Safe Trade Price Guardrails | Post-Job Google 5★ Reviews + Local Schema | Mandarin / Cantonese Owner Summary |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume (`calllume.com`)** | **$399 Core** / **$699 Growth** (Unlimited) | **Zero lock-in (Month-to-Month, 7-Day $0 Trial, 60-sec `*71`)** | **Yes (<3s SMS + photo/ZIP + 10-min follow-up)** | **Yes (Roofing, HVAC, Dental + safety red alerts)** | **Yes (Keyword-guided SMS + JSON-LD Schema)** | **Yes (Included free)** |
+| **CallLume (`calllume.com`)** | **$399 Core** / **$399 Growth** (Unlimited) | **Zero lock-in (Month-to-Month, 7-Day $0 Trial, 60-sec `*71`)** | **Yes (<3s SMS + photo/ZIP + 10-min follow-up)** | **Yes (Roofing, HVAC, Dental + safety red alerts)** | **Yes (Keyword-guided SMS + JSON-LD Schema)** | **Yes (Included free)** |
 | **NiceJob** | $75–$135/mo | Core month-to-month; **Sites add-on locks full code export for 36 months**; 6-mo repeat-invite block | **No** (pure review/reputation tool, not an inbound dispatch desk) | No | Review links & widgets only (no custom Schema) | No |
 | **LeadTruffle** | Hidden demo-gated (~$149+/mo) | Sales demo required; dedicated 10DLC requires Growth tier; no 15-sec browser sandbox | Lead SMS qualification (volume scaled) | Basic | **No** (no post-job Google 5★ review + Schema pack) | No |
 | **Avoca** | **$1,000–$3,500+/mo** (+~$600+ setup) | **Mandatory annual contract; no free trial; 2–4 week rollout** | Built for $3M+ ServiceTitan PE groups | Enterprise config | **No** | No |
