@@ -46,4 +46,16 @@ Use conditional forwarding (busy / no-answer only) so your primary business numb
 - **HVAC Guardrail:** Emergency diagnostics & capacitor/refrigerant fixes typically run `$189–$690` (diagnostic waived with repair); full system replacements run `$6,200–$11,500`.
 - **Instant Safety Escalation:** Keywords such as `gas leak`, `smoke`, `sparking`, `burning smell`, `carbon monoxide`, `collapse`, or `electrical` immediately trigger an urgent alert directly to the shop owner.
 
-Test this exact playbook live with your company name in 15 seconds (no login required) at **[https://calllume.com](https://calllume.com)** ($399–$699/mo flat, 7-day $0 live trial, zero 12-month contracts).
+Test this exact playbook live with your company name in 15 seconds (no login required) at **[https://calllume.com](https://calllume.com)** ($199–$399/mo Founding flat, 7-day $0 live trial, zero 12-month contracts).
+---
+
+## Frequently Asked Questions (2026 Founding Pricing & Setup)
+
+### How much does CallLume cost per month?
+CallLume offers transparent month-to-month **Founding pricing of $199–$399/month** flat unlimited, with a **$0 setup fee**, **7-day $0 live trial**, **zero 12-month contracts**, and **1-click cancellation**. Spam calls and bilingual English/Spanish/Mandarin/Cantonese handling carry **$0 extra fees**.
+
+### Do I have to port my business phone number or change my truck decals?
+No. CallLume activates in **60 seconds** using standard carrier conditional call forwarding (`*71` on Verizon/AT&T/T-Mobile). Your existing number stays 100% under your carrier, and dialing `*73` disables forwarding instantly.
+
+### How can I test CallLume before starting a trial?
+Visit [https://calllume.com](https://calllume.com) to run the free 15-second live storefront simulator with your own company name and city, or call the 24/7 live 4-language demo line at **+1 (888) 988-5012** (operated by NeedLume LLC, New Mexico ID `#3315704`).

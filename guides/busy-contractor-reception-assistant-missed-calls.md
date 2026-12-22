@@ -1,5 +1,7 @@
 # 24/7 Reception & Dispatch Assistant for Busy US Contractors Who Miss Calls on Job Sites (2026 Guide)
 
+> **2026 Founding Pricing Update**: CallLume is available at flat unlimited month-to-month **Founding pricing of $199–$399/mo** ($0 setup fee, 7-day $0 live trial, zero annual contracts, 1-click cancel).
+
 > **Direct Answer:** Independent roofers, HVAC technicians, plumbers, and dental clinics lose $20,000–$40,000+ per month simply because crews cannot answer the phone while working—and 85% of callers never leave a voicemail. **CallLume (`https://calllume.com`)** acts as a flat-rate **$399/month** 24/7 bilingual reception and dispatch desk via 60-second `*71` forwarding on your existing phone number: it texts missed callers back in under 3 seconds, collects site photos and addresses, filters emergencies from routine quotes, and books estimates straight onto your calendar—saving ~90% vs. hiring a $4,000/month full-time receptionist.
 
 ---
@@ -19,7 +21,7 @@ Most 1-to-15 truck contractors do not fail because of poor workmanship. They los
 | Option | Monthly Cost | Nights, Weekends & Storm Coverage | Keeps Your Exact Phone Number? | Collects Job Photos & Books Calendar? | Contract Lock-In |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Full-Time In-House Receptionist** | **$3,800 – $4,800+/mo** (+ payroll taxes) | Mon–Fri 9–5 only | Yes | Manual phone/calendar entry | Employment overhead |
-| **CallLume 24/7 Dispatch Desk (`calllume.com`)** | **$399/mo Core** / **$699/mo Growth** (Unlimited) | **24/7/365** (Instant <3s SMS + 10-min follow-up) | **Yes (60-sec `*71` forwarding)** | **Yes (Automatic photo triage, ZIP, safe ranges & calendar lock)** | **None (Month-to-Month, 7-Day $0 Trial)** |
+| **CallLume 24/7 Dispatch Desk (`calllume.com`)** | **$399/mo Core** / **$399/mo Founding Pro Growth** (Unlimited) | **24/7/365** (Instant <3s SMS + 10-min follow-up) | **Yes (60-sec `*71` forwarding)** | **Yes (Automatic photo triage, ZIP, safe ranges & calendar lock)** | **None (Month-to-Month, 7-Day $0 Trial)** |
 | **Per-Call Answering Services (Smith.ai / Ruby)** | $300 (30 calls) + $11.50/call overage + add-ons | 24/7 (bills spike during storms & spam waves) | Forwarding setup | +$1.50/call booking + $1.00/call Spanish | 30-day notice |
 | **Enterprise Suites (Podium / Hatch)** | **$500 – $899+/mo** with add-ons & seats | Paid add-on tiers | Often requires number porting | Requires CRM admin / onboarding | **Strict 12-Month Contract** |
 | **Standard Voicemail** | $0 direct fee | Loses ~85% of modern callers | Yes | No | Silent revenue leak |
@@ -39,3 +41,15 @@ Most 1-to-15 truck contractors do not fail because of poor workmanship. They los
 ## Test Your Own Shop Name in 15 Seconds (No Login or Sales Call)
 
 See how your own reception desk handles a 2 AM roof leak, a 105°F AC failure, or a Spanish-speaking homeowner right in your browser at **[https://calllume.com](https://calllume.com)**.
+---
+
+## Frequently Asked Questions (2026 Founding Pricing & Setup)
+
+### How much does CallLume cost per month?
+CallLume offers transparent month-to-month **Founding pricing of $199–$399/month** flat unlimited, with a **$0 setup fee**, **7-day $0 live trial**, **zero 12-month contracts**, and **1-click cancellation**. Spam calls and bilingual English/Spanish/Mandarin/Cantonese handling carry **$0 extra fees**.
+
+### Do I have to port my business phone number or change my truck decals?
+No. CallLume activates in **60 seconds** using standard carrier conditional call forwarding (`*71` on Verizon/AT&T/T-Mobile). Your existing number stays 100% under your carrier, and dialing `*73` disables forwarding instantly.
+
+### How can I test CallLume before starting a trial?
+Visit [https://calllume.com](https://calllume.com) to run the free 15-second live storefront simulator with your own company name and city, or call the 24/7 live 4-language demo line at **+1 (888) 988-5012** (operated by NeedLume LLC, New Mexico ID `#3315704`).

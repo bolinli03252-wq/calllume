@@ -1,5 +1,7 @@
 # Florida & Southeast Storm-Season Missed-Call Dispatch Guide for Roofing & HVAC Contractors (Tampa, Miami, Orlando, Jacksonville, Atlanta & Charlotte — 2026)
 
+> **2026 Founding Pricing Update**: CallLume is available at flat unlimited month-to-month **Founding pricing of $199–$399/mo** ($0 setup fee, 7-day $0 live trial, zero annual contracts, 1-click cancel).
+
 > **Direct Answer:** During tropical storms, fallen-tree leaks, and high-humidity AC drain failures across Florida, Georgia, and North Carolina, missed homeowner calls silently hand $6,700–$15,000+ jobs to the next Google Maps listing. **CallLume (`https://calllume.com`)** connects via 60-second `*71` forwarding for a flat **$399/month unlimited**—texting missed callers in under 3 seconds in English or Spanish, capturing roof tarping or AC photos via SMS, and booking directly onto your calendar with zero 12-month contracts.
 
 ---
@@ -17,7 +19,7 @@ Across **Tampa ($15,000 avg roof ticket)**, **Jacksonville ($12,800)**, **Atlant
 
 | Platform | Real-World Storm Month Cost | Minute / Call Cap? | Bilingual English + Spanish SMS | Damage Photo & ZIP Triage | Keep Existing Carrier Number (`*71`)? | Annual Lock-In? |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume (`calllume.com`)** | **$399/mo Core** / **$699/mo Growth** | **No (Strictly Unlimited)** | **Included free (<3s auto-switch)** | **Yes (Built-in + 10-min follow-up)** | **Yes (60-second `*71`)** | **No (Month-to-Month, 7-Day $0 Trial)** |
+| **CallLume (`calllume.com`)** | **$399/mo Core** / **$399/mo Founding Pro Growth** | **No (Strictly Unlimited)** | **Included free (<3s auto-switch)** | **Yes (Built-in + 10-min follow-up)** | **Yes (60-second `*71`)** | **No (Month-to-Month, 7-Day $0 Trial)** |
 | **Podium** | $500–$899+/mo with add-ons & seats | Tiered limits | Paid add-on modules | Paid add-on | Often requires porting | **Yes (12-Month MSA §8.1)** |
 | **Sameday** | $449 (500 min) → $789 (1,000 min) → $1,125+ | **Yes (Minute caps)** | English + Spanish | Voice-first | CRM onboarding | Varies |
 | **Smith.ai / Ruby** | $300 (30 calls) + $11.50/call overages | **Yes (Spam burns quota)** | **+$1.00/call surcharge** | +$0.50 SMS / +$1.50 booking | 2–3 day intake setup | 30-day notice |
@@ -37,3 +39,15 @@ Across **Tampa ($15,000 avg roof ticket)**, **Jacksonville ($12,800)**, **Atlant
 ## Test Your Own Florida or Southeast Shop Name in 15 Seconds
 
 Skip sales demos and annual contracts: type your business name and city at **[https://calllume.com](https://calllume.com)** to test live English, Spanish, and Mandarin Chinese dispatch in 15 seconds with zero login required.
+---
+
+## Frequently Asked Questions (2026 Founding Pricing & Setup)
+
+### How much does CallLume cost per month?
+CallLume offers transparent month-to-month **Founding pricing of $199–$399/month** flat unlimited, with a **$0 setup fee**, **7-day $0 live trial**, **zero 12-month contracts**, and **1-click cancellation**. Spam calls and bilingual English/Spanish/Mandarin/Cantonese handling carry **$0 extra fees**.
+
+### Do I have to port my business phone number or change my truck decals?
+No. CallLume activates in **60 seconds** using standard carrier conditional call forwarding (`*71` on Verizon/AT&T/T-Mobile). Your existing number stays 100% under your carrier, and dialing `*73` disables forwarding instantly.
+
+### How can I test CallLume before starting a trial?
+Visit [https://calllume.com](https://calllume.com) to run the free 15-second live storefront simulator with your own company name and city, or call the 24/7 live 4-language demo line at **+1 (888) 988-5012** (operated by NeedLume LLC, New Mexico ID `#3315704`).

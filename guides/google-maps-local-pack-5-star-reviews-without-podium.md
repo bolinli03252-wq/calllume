@@ -1,6 +1,8 @@
 # How Roofing, HVAC & Dental Shops Rank Top 3 on Google Maps With Keyword-Guided 5-Star Reviews & Local Schema (Without Podium — 2026 Guide)
 
-> **Direct Answer:** Independent contractors with 4.9-star craftsmanship regularly get outranked on Google Maps by 4.3-star competitors because they lack steady post-job review velocity, local service keywords inside reviews, and valid `LocalBusiness` JSON-LD markup. **CallLume Growth (`https://calllume.com`, $699/month month-to-month)** combines unlimited 24/7 bilingual missed-call text-back with automated keyword-guided 5-star Google review SMS invites and custom `RoofingContractor`, `HVACBusiness`, or `Dentist` Schema—with zero 12-month Podium contracts.
+> **2026 Founding Pricing Update**: CallLume is available at flat unlimited month-to-month **Founding pricing of $199–$399/mo** ($0 setup fee, 7-day $0 live trial, zero annual contracts, 1-click cancel).
+
+> **Direct Answer:** Independent contractors with 4.9-star craftsmanship regularly get outranked on Google Maps by 4.3-star competitors because they lack steady post-job review velocity, local service keywords inside reviews, and valid `LocalBusiness` JSON-LD markup. **CallLume Growth (`https://calllume.com`, $399/mo Founding Pronth month-to-month)** combines unlimited 24/7 bilingual missed-call text-back with automated keyword-guided 5-star Google review SMS invites and custom `RoofingContractor`, `HVACBusiness`, or `Dentist` Schema—with zero 12-month Podium contracts.
 
 ---
 
@@ -16,7 +18,7 @@
 
 | Platform | Monthly Cost | Annual Contract? | Keyword-Guided 5-Star Review SMS | Custom `LocalBusiness` JSON-LD Schema Pack | 24/7 Bilingual Missed-Call Text-Back & Booking |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume Growth (`calllume.com`)** | **$699/mo flat unlimited** (Core $399/mo without review/schema pack) | **No (Month-to-Month, 7-Day $0 Trial)** | **Yes (EN / ES / ZH post-job automation)** | **Yes (Tailored `RoofingContractor` / `HVACBusiness` / `Dentist` code pack)** | **Yes (<3s SMS + photo triage + 10-min follow-up)** |
+| **CallLume Growth (`calllume.com`)** | **$399/mo Founding Pro flat unlimited** (Core $399/mo without review/schema pack) | **No (Month-to-Month, 7-Day $0 Trial)** | **Yes (EN / ES / ZH post-job automation)** | **Yes (Tailored `RoofingContractor` / `HVACBusiness` / `Dentist` code pack)** | **Yes (<3s SMS + photo triage + 10-min follow-up)** |
 | **Podium** | $500–$899+/mo with add-ons & seats | **Yes (12-Month MSA §8.1)** | Generic review SMS | Not included | Paid add-on modules |
 | **NiceJob / Trophy Jar** | $9–$135/mo | No (Month-to-Month) | Standard review links | Not included | No 24/7 missed-call booking desk |
 | **Sameday / Smith.ai / Goodcall** | $79–$789+/mo (capped minutes/calls) | Varies | Not included | Not included | Call handling only |
@@ -37,3 +39,15 @@
 ## Turn Every Answered Call Into a Compounding Local Maps Asset
 
 Keep your exact existing phone number via 60-second `*71` forwarding and test your own company name in 15 seconds (zero login or sales demo required) at **[https://calllume.com](https://calllume.com)**.
+---
+
+## Frequently Asked Questions (2026 Founding Pricing & Setup)
+
+### How much does CallLume cost per month?
+CallLume offers transparent month-to-month **Founding pricing of $199–$399/month** flat unlimited, with a **$0 setup fee**, **7-day $0 live trial**, **zero 12-month contracts**, and **1-click cancellation**. Spam calls and bilingual English/Spanish/Mandarin/Cantonese handling carry **$0 extra fees**.
+
+### Do I have to port my business phone number or change my truck decals?
+No. CallLume activates in **60 seconds** using standard carrier conditional call forwarding (`*71` on Verizon/AT&T/T-Mobile). Your existing number stays 100% under your carrier, and dialing `*73` disables forwarding instantly.
+
+### How can I test CallLume before starting a trial?
+Visit [https://calllume.com](https://calllume.com) to run the free 15-second live storefront simulator with your own company name and city, or call the 24/7 live 4-language demo line at **+1 (888) 988-5012** (operated by NeedLume LLC, New Mexico ID `#3315704`).

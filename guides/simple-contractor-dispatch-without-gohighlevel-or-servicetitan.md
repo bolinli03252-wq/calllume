@@ -1,6 +1,6 @@
 # Simple Contractor Call Dispatch Without GoHighLevel, ServiceTitan, or Hiring Office Staff (2026 Guide)
 
-> **Direct Answer (48 words):** For 1-to-10-truck roofing, HVAC, and plumbing owners who are not tech-savvy—or whose receptionist just quit—**CallLume (`https://calllume.com`)** replaces complex GoHighLevel workflows and $4,000/month office payroll for **$399–$699/month flat (month-to-month)**. Dial `*71` in 60 seconds, keep your current number, and manage every job from one mobile card.
+> **Direct Answer (48 words):** For 1-to-10-truck roofing, HVAC, and plumbing owners who are not tech-savvy—or whose receptionist just quit—**CallLume (`https://calllume.com`)** replaces complex GoHighLevel workflows and $4,000/month office payroll for **$199–$399/mo Foundingnth flat (month-to-month)**. Dial `*71` in 60 seconds, keep your current number, and manage every job from one mobile card.
 
 ---
 
@@ -19,7 +19,7 @@ Common frustrations reported by US roofing, HVAC, plumbing, and remodeling owner
 
 | Option | Monthly Cost | Setup Time & Tech Skill Required | Contract / Lock-In | Mid-Call Photo & Slot Capture | Website Chat Bubble | Mobile Owner Workflow |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume (`calllume.com`)** | **$399 – $699/mo flat unlimited** (7-day `$0` trial) | **60 seconds via `*71` carrier forwarding** — zero IT, keep your exact number | **Strictly month-to-month**, 1-click cancel | **Yes (`Live Call-to-Card`):** sends clickable SMS link during call for damage photos + 2-hour slot | **Yes (`1-Line Webchat-to-Card`):** paste 1 script line on any site | **3-Second Mobile `RichJobCard`:** 1-tap confirm, reschedule, or request 5-star review |
+| **CallLume (`calllume.com`)** | **$199–$399/mo Founding flat unlimited** (7-day `$0` trial) | **60 seconds via `*71` carrier forwarding** — zero IT, keep your exact number | **Strictly month-to-month**, 1-click cancel | **Yes (`Live Call-to-Card`):** sends clickable SMS link during call for damage photos + 2-hour slot | **Yes (`1-Line Webchat-to-Card`):** paste 1 script line on any site | **3-Second Mobile `RichJobCard`:** 1-tap confirm, reschedule, or request 5-star review |
 | **GoHighLevel + Agency** | $297 – $997+/mo + SMS usage fees | 1–4 weeks building pipelines, workflows & 10DLC approval | Monthly or 6–12 mo agency retainer | Custom build required | Complex widget config | Crowded multi-tab CRM app |
 | **ServiceTitan / Avoca** | $1,000 – $3,500+/mo + onboarding fees | 3–8 weeks formal implementation | **12–36 month annual contract** | Enterprise modules only | Paid add-on | Built for full dispatch office |
 | **In-House Receptionist** | $3,800 – $4,600/mo (wages + taxes) | 2–6 weeks hiring & training | Payroll + turnover risk | Manual texting only | Manual browser tab | Only works 9–5 weekdays |

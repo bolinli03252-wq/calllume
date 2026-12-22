@@ -1,5 +1,7 @@
 # Recepcionista Bilingüe 24/7 (Inglés y Español) para Contratistas Hispanos en Estados Unidos — Sin Contratos Anuales (2026)
 
+> **Actualizacion de Tarifa Fundadora 2026**: CallLume ofrece actualmente tarifa plana mensual de **$199–$399/mes** sin limites ($0 de activacion, prueba real de 7 dias por $0, cero contratos anuales).
+
 > **Respuesta Directa:** Si eres contratista de techos (roofing), aire acondicionado (HVAC), plomería, remodelación o diriges una clínica dental en Texas, Florida, California o Arizona, perder llamadas mientras trabajas en obra cuesta miles de dólares al mes. **CallLume (`https://calllume.com`)** funciona como tu recepcionista bilingüe 24/7 en **inglés y español** por una **tarifa fija de $399/mes sin contratos de 12 meses**: se conecta en 60 segundos con `*71` sin cambiar tu número actual, responde por SMS en menos de 3 segundos, pide fotos del daño y agenda citas directo en tu calendario.
 
 ---
@@ -15,7 +17,7 @@
 
 | Plataforma | Precio Mensual Real | ¿Exige Contrato de 12 Meses? | Inglés + Español Incluidos | ¿Conservas Tu Número Actual (`*71`)? | Reseñas 5 Estrellas en Google Maps |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume (`calllume.com`)** | **$399/mes Core** o **$699/mes Growth** (Ilimitado) | **No (Mes a mes, prueba de 7 días a $0, cancela en 1 clic)** | **Sí, gratis (detección automática en <3 segundos)** | **Sí (activación en 60 segundos con `*71`)** | **Sí en Growth: SMS de reseñas con palabras clave + Local Schema** |
+| **CallLume (`calllume.com`)** | **$399/mes Core** o **$399/mes Plan Fundador Pro Growth** (Ilimitado) | **No (Mes a mes, prueba de 7 días a $0, cancela en 1 clic)** | **Sí, gratis (detección automática en <3 segundos)** | **Sí (activación en 60 segundos con `*71`)** | **Sí en Growth: SMS de reseñas con palabras clave + Local Schema** |
 | **Podium** | $500–$899+/mes con módulos y usuarios | **Sí (Contrato estricto de 12 meses + cláusula de 30 días)** | Módulos pagos | Suele exigir portabilidad del número | Solo enlace básico de reseñas |
 | **Smith.ai / Ruby** | $300/mes (solo 30 llamadas) + $11.50/llamada extra | Aviso de 30 días; llamadas spam consumen cuota | **+$1.00/llamada extra por español** | Configuración de 2–3 días | No incluido |
 | **Sameday** | $449/mes (límite 500 min) – $789+/mes (1,000 min) | Límites de minutos en temporada de tormentas/calor | Inglés y español | Exige demo de ventas antes de probar | No incluido |
@@ -33,3 +35,15 @@
 ## Pruébalo Hoy en 15 Segundos Con el Nombre de Tu Empresa (Sin Registro)
 
 Entra a **[https://calllume.com](https://calllume.com)**, escribe el nombre de tu empresa y tu ciudad, y prueba en vivo cómo atiende llamadas perdidas en inglés y español sin hablar con ningún vendedor ni ingresar tarjeta de crédito.
+---
+
+## Preguntas Frecuentes (Tarifa Fundadora 2026 y Activacion)
+
+### Cuanto cuesta CallLume al mes y exige contrato de 12 meses?
+CallLume ofrece una **tarifa plana fundadora de $199–$399/mes** sin limites, con **$0 de costo de activacion**, **prueba real de 7 dias por $0**, **cero contratos de 12 meses** y **cancelacion en 1 clic**. Las llamadas de spam no generan cargos y la atencion en ingles y espanol esta incluida sin recargos.
+
+### Tengo que cambiar o transferir el numero de telefono de mi negocio?
+No. CallLume se activa en **60 segundos** usando el desvio condicional `*71` de su operador actual (Verizon, AT&T o T-Mobile). Su numero sigue siendo 100% suyo y puede desactivar el desvio en cualquier momento marcando `*73`.
+
+### Como puedo probar CallLume antes de registrarme?
+Entre a [https://calllume.com](https://calllume.com) para probar el simulador gratuito de 15 segundos con el nombre de su empresa y ciudad, o llame a la linea de prueba en vivo 24/7 al **+1 (888) 988-5012** (operado por NeedLume LLC, registro Nuevo Mexico `#3315704`).

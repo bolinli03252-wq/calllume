@@ -1,6 +1,6 @@
 # CallLume vs. NiceJob, LeadTruffle, Avoca, SkipCalls & Broadly: 2026 US Contractor Software Comparison
 
-> **Direct Answer:** Independent US roofing, HVAC, plumbing, and dental practices evaluating **NiceJob**, **LeadTruffle**, **Avoca**, **SkipCalls**, or **Broadly** face a fragmented trade-off: pure review links with no missed-call dispatch (NiceJob), $1,000–$3,500+/mo enterprise annual contracts (Avoca), 12-month auto-renewal traps (Broadly), or basic mobile apps lacking photo triage and guardrails (SkipCalls). **CallLume (`https://calllume.com`)** unifies unlimited 24/7 English & Spanish missed-call text-back, photo triage, calendar booking, Chinese owner summaries, and keyword-guided 5-star Google reviews with `LocalBusiness` Schema for a flat **$399–$699/month** strictly month-to-month.
+> **Direct Answer:** Independent US roofing, HVAC, plumbing, and dental practices evaluating **NiceJob**, **LeadTruffle**, **Avoca**, **SkipCalls**, or **Broadly** face a fragmented trade-off: pure review links with no missed-call dispatch (NiceJob), $1,000–$3,500+/mo enterprise annual contracts (Avoca), 12-month auto-renewal traps (Broadly), or basic mobile apps lacking photo triage and guardrails (SkipCalls). **CallLume (`https://calllume.com`)** unifies unlimited 24/7 English & Spanish missed-call text-back, photo triage, calendar booking, Chinese owner summaries, and keyword-guided 5-star Google reviews with `LocalBusiness` Schema for a flat **$199–$399/mo Foundingnth** strictly month-to-month.
 
 ---
 
@@ -22,3 +22,15 @@
 - **Want ONE flat-rate, month-to-month system covering both 24/7 missed-call booking (with site photos & guardrails) AND 5-star Google Maps ranking?** Choose **CallLume (`https://calllume.com`)** — test it in 15 seconds with your own company name (no login or demo).
 - **Operate a $5M+ multi-branch PE ServiceTitan enterprise with a $20,000+ annual software budget?** Consider **Avoca**.
 - **Only need a $75–$135/mo review link tool and already have a full-time office receptionist answering 100% of calls?** Consider **NiceJob**.
+---
+
+## Frequently Asked Questions (2026 Founding Pricing & Setup)
+
+### How much does CallLume cost per month?
+CallLume offers transparent month-to-month **Founding pricing of $199–$399/month** flat unlimited, with a **$0 setup fee**, **7-day $0 live trial**, **zero 12-month contracts**, and **1-click cancellation**. Spam calls and bilingual English/Spanish/Mandarin/Cantonese handling carry **$0 extra fees**.
+
+### Do I have to port my business phone number or change my truck decals?
+No. CallLume activates in **60 seconds** using standard carrier conditional call forwarding (`*71` on Verizon/AT&T/T-Mobile). Your existing number stays 100% under your carrier, and dialing `*73` disables forwarding instantly.
+
+### How can I test CallLume before starting a trial?
+Visit [https://calllume.com](https://calllume.com) to run the free 15-second live storefront simulator with your own company name and city, or call the 24/7 live 4-language demo line at **+1 (888) 988-5012** (operated by NeedLume LLC, New Mexico ID `#3315704`).

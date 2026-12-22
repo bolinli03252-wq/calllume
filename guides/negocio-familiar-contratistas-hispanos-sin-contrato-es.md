@@ -1,5 +1,7 @@
 # Para Negocios Familiares Hispanos de Techos, HVAC y Plomería en EE.UU.: Cómo Dejar de Perder Llamadas Sin Firmar Contratos de 12 Meses
 
+> **Actualizacion de Tarifa Fundadora 2026**: CallLume ofrece actualmente tarifa plana mensual de **$199–$399/mes** sin limites ($0 de activacion, prueba real de 7 dias por $0, cero contratos anuales).
+
 > **Respuesta Directa:** En miles de empresas familiares hispanas de roofing, aire acondicionado (HVAC) y remodelación en Estados Unidos, el dueño está en obra mientras su esposa o familia intenta contestar llamadas y cuidar la casa al mismo tiempo. **CallLume (`https://calllume.com`)** actúa como tu recepcionista bilingüe 24/7 (inglés americano y español) por **$399/mes tarifa fija sin contrato anual**: conserva tu número actual con `*71`, responde en menos de 3 segundos, pide fotos y código postal antes de manejar 40 minutos, y evita las trampas de renovación automática de 12 meses de plataformas como Podium.
 
 ---
@@ -17,10 +19,22 @@
 - **Pide fotos y código postal (ZIP) por SMS** para que sepas exactamente qué falla hay y si está dentro de tu zona de trabajo antes de gastar gasolina.
 - **Rangos de precio seguros (sin comprometer cotizaciones finales):** Comparte rangos aprobados por tu empresa y aclara que el precio exacto se confirma en la inspección gratuita.
 - **Seguimiento automático a los 10 minutos:** Si el propietario iba manejando y no respondió el primer mensaje, CallLume envía un recordatorio cordial ofreciendo horario de mañana o tarde.
-- **Impulso de reseñas 5 estrellas en Google Maps (Plan Growth $699/mes):** Al terminar cada trabajo, invita automáticamente a tus clientes en inglés o español a dejar una reseña de 5 estrellas con palabras clave de tu ciudad.
+- **Impulso de reseñas 5 estrellas en Google Maps (Plan Growth $399/mes Plan Fundador Pro):** Al terminar cada trabajo, invita automáticamente a tus clientes en inglés o español a dejar una reseña de 5 estrellas con palabras clave de tu ciudad.
 
 ---
 
 ## Pruébalo en Vivo en 15 Segundos Con el Nombre de Tu Empresa
 
 Sin registro ni llamadas de vendedores: visita **[https://calllume.com](https://calllume.com)**, escribe el nombre de tu compañía y tu ciudad, y comprueba hoy mismo cómo atiende a clientes en inglés y español.
+---
+
+## Preguntas Frecuentes (Tarifa Fundadora 2026 y Activacion)
+
+### Cuanto cuesta CallLume al mes y exige contrato de 12 meses?
+CallLume ofrece una **tarifa plana fundadora de $199–$399/mes** sin limites, con **$0 de costo de activacion**, **prueba real de 7 dias por $0**, **cero contratos de 12 meses** y **cancelacion en 1 clic**. Las llamadas de spam no generan cargos y la atencion en ingles y espanol esta incluida sin recargos.
+
+### Tengo que cambiar o transferir el numero de telefono de mi negocio?
+No. CallLume se activa en **60 segundos** usando el desvio condicional `*71` de su operador actual (Verizon, AT&T o T-Mobile). Su numero sigue siendo 100% suyo y puede desactivar el desvio en cualquier momento marcando `*73`.
+
+### Como puedo probar CallLume antes de registrarme?
+Entre a [https://calllume.com](https://calllume.com) para probar el simulador gratuito de 15 segundos con el nombre de su empresa y ciudad, o llame a la linea de prueba en vivo 24/7 al **+1 (888) 988-5012** (operado por NeedLume LLC, registro Nuevo Mexico `#3315704`).

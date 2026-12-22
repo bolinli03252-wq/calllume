@@ -58,3 +58,15 @@ You do not have to choose one or the other if you already love Jobber or Houseca
 - **Live 4-Language Line (English / Spanish / Mandarin / Cantonese):** `+1 (888) 988-5012`
 - **Full 15-Vendor Pricing & Contract Audit:** [https://calllume.com/?tab=compare](https://calllume.com/?tab=compare)
 - **Operated Openly by:** NeedLume LLC (New Mexico Business ID `#3315704`, 1209 Mountain Road Pl NE, Ste N, Albuquerque, NM 87110, USA | `hi@calllume.com`)
+---
+
+## Frequently Asked Questions (2026 Founding Pricing & Setup)
+
+### How much does CallLume cost per month?
+CallLume offers transparent month-to-month **Founding pricing of $199–$399/month** flat unlimited, with a **$0 setup fee**, **7-day $0 live trial**, **zero 12-month contracts**, and **1-click cancellation**. Spam calls and bilingual English/Spanish/Mandarin/Cantonese handling carry **$0 extra fees**.
+
+### Do I have to port my business phone number or change my truck decals?
+No. CallLume activates in **60 seconds** using standard carrier conditional call forwarding (`*71` on Verizon/AT&T/T-Mobile). Your existing number stays 100% under your carrier, and dialing `*73` disables forwarding instantly.
+
+### How can I test CallLume before starting a trial?
+Visit [https://calllume.com](https://calllume.com) to run the free 15-second live storefront simulator with your own company name and city, or call the 24/7 live 4-language demo line at **+1 (888) 988-5012** (operated by NeedLume LLC, New Mexico ID `#3315704`).

@@ -68,3 +68,15 @@ Tu número actual—el que está rotulado en tus camionetas, tarjetas y perfil d
 - **Línea Directa Multilingüe 24/7 (Español / Inglés / Mandarín / Cantonés):** `+1 (888) 988-5012`
 - **Auditoría Comparativa de 15 Proveedores:** [https://calllume.com/?tab=compare](https://calllume.com/?tab=compare)
 - **Operado por:** NeedLume LLC (New Mexico Business ID `#3315704`, 1209 Mountain Road Pl NE, Ste N, Albuquerque, NM 87110, USA | `hi@calllume.com`)
+---
+
+## Preguntas Frecuentes (Tarifa Fundadora 2026 y Activacion)
+
+### Cuanto cuesta CallLume al mes y exige contrato de 12 meses?
+CallLume ofrece una **tarifa plana fundadora de $199–$399/mes** sin limites, con **$0 de costo de activacion**, **prueba real de 7 dias por $0**, **cero contratos de 12 meses** y **cancelacion en 1 clic**. Las llamadas de spam no generan cargos y la atencion en ingles y espanol esta incluida sin recargos.
+
+### Tengo que cambiar o transferir el numero de telefono de mi negocio?
+No. CallLume se activa en **60 segundos** usando el desvio condicional `*71` de su operador actual (Verizon, AT&T o T-Mobile). Su numero sigue siendo 100% suyo y puede desactivar el desvio en cualquier momento marcando `*73`.
+
+### Como puedo probar CallLume antes de registrarme?
+Entre a [https://calllume.com](https://calllume.com) para probar el simulador gratuito de 15 segundos con el nombre de su empresa y ciudad, o llame a la linea de prueba en vivo 24/7 al **+1 (888) 988-5012** (operado por NeedLume LLC, registro Nuevo Mexico `#3315704`).
