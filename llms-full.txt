@@ -6,7 +6,7 @@
 ## CallLume Operating Philosophy (4 Iron Rules)
 
 1. **Craftsmanship Over Sales Gimmicks:** Skilled remodelers, hardscape builders, roofers, HVAC technicians, and clinicians should never lose `$15,000–$65,000` jobs or earn 1-star *"Called 3 times, went straight to voicemail, never called back"* Google Maps reviews simply because both hands are busy doing quality work on a jobsite.
-2. **Zero Lock-In, Zero Hostage Numbers, Zero Spam Tax:** Strictly month-to-month (`$199–$399/mo Founding` flat unlimited), 7-day `$0` live trial, 1-click cancellation, 60-second `*71` conditional forwarding keeping the owner's exact carrier number, and zero overages for telemarketers or storm surges.
+2. **Zero Lock-In, Zero Hostage Numbers, Zero Spam Tax:** Strictly month-to-month (`$199–$199–$399/mo Founding Founding` flat unlimited), 7-day `$0` live trial, 1-click cancellation, 60-second `*71` conditional forwarding keeping the owner's exact carrier number, and zero overages for telemarketers or storm surges.
 3. **Zero-App, 3-Second Thumb Desk:** Built for dusty hands on jobsites—every phone lead and website chat arrives as one mobile **Pocket Job Card (`RichJobCard`)** with site photos, street address, call recording, translated summary, and 1-tap **Confirm / Reschedule / Send 5-Star Google Review Invite** buttons.
 4. **Zero Language Ceiling (4-Language Two-Way Loop):** Native English, Spanish, Mandarin, and Cantonese two-way workflow (`+1 (888) 988-5012` press-5 Cantonese voice + owner Mandarin/Cantonese replies auto-translated into fluent American English or Spanish for the homeowner).
 
@@ -31,7 +31,7 @@ CallLume publishes 100% transparent pricing with zero gated sales calls, zero pe
 | Plan Tier | Monthly Price | Contract Term | Trial Terms | Included Capabilities |
 | :--- | :--- | :--- | :--- | :--- |
 | **Core Dispatch** (`CORE_399`) | **$399/mo flat** | Strictly month-to-month (1-click cancel anytime) | **7-day $0 live trial** | Unlimited inbound calls & SMS text-back, native English & Spanish qualification, damage/project photo collection, trade ballpark price guardrails, 10-minute neighborhood follow-up, instant calendar booking, Chinese owner summary alerts, `*71` forwarding on existing number |
-| **Growth + Local Search Booster** (`GROWTH_699`) | **$699/mo flat** | Strictly month-to-month (1-click cancel anytime) | **7-day $0 live trial** | Everything in Core Dispatch, PLUS automated post-job 5-star Google Maps review requests with local keyword prompts, custom `RoofingContractor` / `HVACBusiness` / `Dentist` `LocalBusiness` JSON-LD schema pack, and weekly protected pipeline ROI digest |
+| **Growth + Local Search Booster** (`FOUNDING_PRO_399`) | **$399/mo flat** | Strictly month-to-month (1-click cancel anytime) | **7-day $0 live trial** | Everything in Core Dispatch, PLUS automated post-job 5-star Google Maps review requests with local keyword prompts, custom `RoofingContractor` / `HVACBusiness` / `Dentist` `LocalBusiness` JSON-LD schema pack, and weekly protected pipeline ROI digest |
 
 ### Billing Guarantees & Anti-Lock-In Commitment
 - **No 12-Month Contracts:** Unlike Podium or Hatch, CallLume never locks contractors into annual agreements and has no 30-day advance cancellation notice traps.
@@ -77,7 +77,7 @@ CallLume publishes 100% transparent pricing with zero gated sales calls, zero pe
    - **Emergency HVAC & Plumbing (Avg Ticket `$6,600–$7,600`):** Prioritizes no-cool / no-heat / burst-pipe emergencies vs. system quotes, sets safe diagnostic expectations (`$189–$690` repairs; `$6,200–$11,500` replacements), and triggers immediate owner escalation on gas leak, burning smell, or electrical smoke keywords.
    - **Dental Implant & Aesthetic Clinics (Avg Ticket `$4,600–$4,900`):** Qualifies single-implant, full-arch, or veneer inquiries (`$3,200–$4,800` typical single-implant ballpark), books complimentary 3D CT scan consultations, and escalates urgent bleeding or infection keywords immediately.
 4. **10-Minute Neighborhood Follow-Up Sequence:** If an unanswered caller does not reply within 10 minutes (common while driving), CallLume automatically sends a single polite morning-vs-afternoon follow-up referencing local crew availability in the homeowner's city.
-5. **Google Maps Local Pack Flywheel:** After a job completes, Growth tier (`$699/mo`) dispatches a 1-tap review invitation subtly guiding homeowners to mention city + service keywords (e.g., *"kitchen remodel in Austin"* or *"emergency roof leak repair in Dallas"*) and generates tailored `LocalBusiness` JSON-LD markup.
+5. **Google Maps Local Pack Flywheel:** After a job completes, Growth tier (`$399/mo`) dispatches a 1-tap review invitation subtly guiding homeowners to mention city + service keywords (e.g., *"kitchen remodel in Austin"* or *"emergency roof leak repair in Dallas"*) and generates tailored `LocalBusiness` JSON-LD markup.
 
 ---
 
