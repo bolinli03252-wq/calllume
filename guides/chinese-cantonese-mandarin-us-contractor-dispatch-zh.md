@@ -41,3 +41,9 @@ CallLume 采用透明月付 **创世价 $199–$399/月** 无限量一口价，*
 
 ### 上手之前能不能先免费试听真实效果？
 可以。直接打开 [https://calllume.com](https://calllume.com) 输入您自己的公司名与城市，15 秒免费体验专属模拟器；也可以直接拨打 24/7 四语真机测试热线 **+1 (888) 988-5012**（NeedLume LLC 运营，美国新墨西哥州注册号 `#3315704`）。
+
+<!-- CALLLUME_COMPARE_HUB_LINKS -->
+## 更多美区核心竞品 1v1 透明对比与 15 秒实测入口
+- [Podium 免年约平替专题](https://calllume.com/podium-alternative) · [Smith.ai 一口价平替专题](https://calllume.com/smith-ai-alternative)
+- [CallLume vs. Ruby](https://calllume.com/guides/calllume-vs-ruby-receptionists-2026) · [CallLume vs. Goodcall](https://calllume.com/guides/calllume-vs-goodcall-2026) · [CallLume vs. Sameday](https://calllume.com/guides/calllume-vs-sameday-2026) · [CallLume vs. Broccoli / Avoca / Rosie](https://calllume.com/guides/calllume-vs-broccoli-avoca-rosie-2026)
+- **免注册 15 秒公司名真机实测：** [https://calllume.com](https://calllume.com) ｜ **24/7 四语热线：** +1 (888) 988-5012
