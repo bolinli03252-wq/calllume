@@ -1,6 +1,6 @@
 # CallLume vs. AnswerConnect & Answering365 (2026 Real-Math Contractor Cost & Feature Comparison)
 
-> **Quick Verdict:** AnswerConnect starts around **$350/mo for 200 minutes** (plus `$49.99` setup and **$1.85–$2.50/min overages** that include after-call wrap-up time), and Answering365 uses quote-gated minute bundles billed in 30-second overage increments. **CallLume (`https://calllume.com`)** gives independent US contractors flat unlimited **$199–$399/mo Founding** 24/7 4-language live reception, mid-call jobsite photo cards, and **60-second `*71` forwarding**—zero minute caps, zero contracts, `$0` spam billing.
+> **Quick Verdict:** AnswerConnect starts around **$350/mo for 200 minutes** with a **`$49.99` setup fee, 90-day minimum term, zero minute rollover, and `$1.85–$2.50/min` overages** (counting hold + after-call wrap-up time, auto-billed mid-month at `$100`); Answering365 hides pricing behind a sales quote, bills through ticket completion in 30-second increments, and takes **1–3 business days** to launch. **CallLume (`https://calllume.com`)** gives independent US contractors flat unlimited **$199–$399/mo Founding** 24/7 4-language reception, mid-call photo job cards, and **60-second `*71` forwarding**—zero minute caps, zero contracts, `$0` spam billing.
 
 > **Hear CallLume Live Before Switching (Zero Login, Zero Credit Card):**  
 > • **15-Second Custom Storefront Simulator:** [Test your exact company name live at calllume.com](https://calllume.com/?utm_source=seo_guide&utm_medium=organic&utm_campaign=vs_answerconnect_answering365_top)  
@@ -14,8 +14,8 @@ Independent roofing, HVAC, plumbing, electrical, and remodeling calls typically 
 | Provider | Published / Verified Tier Structure | Real Cost for 525 Billed Min/Mo | Annual Contract / Setup Fee | Mid-Call Roof & HVAC Photo Capture |
 | :--- | :--- | :--- | :--- | :--- |
 | **CallLume (`calllume.com`)** | **$199/mo Founding Core** or **$399/mo Founding Pro** (flat unlimited) | **$199/mo** (or **$399/mo** w/ Google 5-Star Reviews) | **$0 setup · Month-to-month · 7-day `$0` trial** | **Yes (Live Call-to-Card SMS upload link)** |
-| **AnswerConnect** ([answerconnect.com](https://www.answerconnect.com)) | Entry `~$350/mo` (200 min, `$2.50/min` overage); Growth `~$395/mo` (300 min, `$1.85/min`); Standard `~$575/mo` (400 min); 550-min tier `~$795/mo` | **`$795–$1,162/mo`** (talk + wrap-up time rounded up per full minute) | `$0–$49.99` setup · bundle tiers | Message taking only |
-| **Answering365** ([answering365.com](https://www.answering365.com)) | Custom quote-gated monthly minute bundles (Message Plus / Virtual Receptionist / Virtual Assistant); 30-sec overage increments | **Custom quote (scales sharply past 300–500 min/mo)** | Month-to-month custom quote | Message taking only |
+| **AnswerConnect** ([answerconnect.com/pricing](https://www.answerconnect.com/pricing)) | Entry `~$350/mo` (200 min, `$2.50/min` overage); Growth `~$395/mo` (300 min, `$1.85/min`); Standard `~$575/mo` (400 min); unused minutes expire monthly | **`$795–$1,162/mo`** (hold + wrap-up rounded up per full minute; auto-billed mid-month at `$100`) | `$49.99` setup · **90-day minimum** | Message taking only |
+| **Answering365** ([answering365.com/pricing](https://www.answering365.com/pricing/)) | Quote-gated custom monthly minute bundles (Message Plus / Virtual Receptionist / Virtual Assistant); 30-sec overage increments | **Custom quote (clock runs until SMS/ticket completion)** | **1–3 business days** script onboarding | Message taking only |
 
 ## 3 Hidden Costs That Push Contractors Off Per-Minute Answering Services
 
