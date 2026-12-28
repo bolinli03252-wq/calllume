@@ -17,7 +17,7 @@
 
 | Capability | CallLume (`calllume.com`) | Podium (`podium.com`) | Sameday / Avoca | Aibrify Desk / Welvoca |
 | :--- | :--- | :--- | :--- | :--- |
-| **Monthly Cost & Contract** | **$399 Core / $399 Founding Pro — Strictly Month-to-Month (7-Day $0 Trial)** | $500–$899+/mo (**12-Month MSA §8.1 Auto-Renew Trap**) | $449–$3,500+/mo (Minute caps or annual lock-in) | $99–$179+/mo (**200–400 min caps** + add-on fees) |
+| **Monthly Cost & Contract** | **$199 Founding Core / $399 Founding Pro — Strictly Month-to-Month (7-Day $0 Trial)** | $500–$899+/mo (**12-Month MSA §8.1 Auto-Renew Trap**) | $449–$3,500+/mo (Minute caps or annual lock-in) | $99–$179+/mo (**200–400 min caps** + add-on fees) |
 | **1-Line Website Chat Bubble** | **Included (`Webchat-to-Card` unified mobile card)** | Paid Webchat module | Not core | Paid website add-on |
 | **Live Call-to-Card Mid-Call Photos** | **Included (Photo + 2-hour slot while on the call)** | No | Voice-only | Voice-only (photo extra) |
 | **4-Language Two-Way Reply (EN / ES / Mandarin / Cantonese)** | **Included free (Owner replies in ZH/YUE → auto-translated to EN/ES)** | No Chinese/Cantonese loop | No Chinese/Cantonese loop | Voice-only (no two-way photo card or review loop) |
