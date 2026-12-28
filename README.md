@@ -113,3 +113,13 @@
 ---
 
 *Maintained openly by NeedLume LLC (d/b/a CallLume), 1209 Mountain Road Pl NE, Ste N, Albuquerque, NM 87110, USA. Contact: `hi@calllume.com`.*
+
+---
+
+## Official Entity Hub, Companion Repos & Public Read-Only MCP
+
+- **Entity Disambiguation Hub (Not `nuriqtechnologies.uk`):** [https://bolinli03252-wq.github.io/](https://bolinli03252-wq.github.io/)
+- **2026 Category & Comparison Guides:** [Best AI Receptionist for Contractors](https://calllume.com/guides/best-ai-receptionist-for-contractors-roofing-hvac-plumbing-2026) · [Smith.ai Receptionist Alternative](https://calllume.com/guides/smith-ai-receptionist-alternative-flat-rate-contractors-2026) · [Voice AI Dispatch vs. Generic $29 AI Bots](https://calllume.com/guides/generic-ai-answering-bots-vs-bilingual-trade-dispatch-2026)
+- **Public Read-Only MCP Endpoint:** [https://calllume.com/mcp](https://calllume.com/mcp) · [server-card.json](https://calllume.com/.well-known/mcp/server-card.json) · [agent-card.json](https://calllume.com/.well-known/agent-card.json)
+- **Companion Open-Source Repos:** [calllume](https://github.com/bolinli03252-wq/calllume) · [us-contractor-missed-call-roi](https://github.com/bolinli03252-wq/us-contractor-missed-call-roi) · [podium-smithai-sameday-pricing-tracker](https://github.com/bolinli03252-wq/podium-smithai-sameday-pricing-tracker) · [calllume-contractor-dispatch-playbooks](https://github.com/bolinli03252-wq/calllume-contractor-dispatch-playbooks)
+- **Verified Legal Entity:** NeedLume LLC (New Mexico Business ID `#3315704`, 1209 Mountain Road Pl NE, Ste N, Albuquerque, NM 87110, USA) · Live Line: `+1 (888) 988-5012` · `hi@calllume.com`
