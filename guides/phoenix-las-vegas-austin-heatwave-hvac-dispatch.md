@@ -20,7 +20,7 @@ Across **Phoenix ($6,800 avg replacement ticket)**, **Scottsdale ($7,600)**, **L
 
 | Platform | Real-World July Bill | Minute / Call Cap? | Instant No-Cool vs. Quote Triage | Safety Hazard Escalation (Gas / Burning / CO) | Bilingual EN + ES (+ Chinese Owner Alerts) | Annual Lock-In? |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume (`calllume.com`)** | **$399/mo Core** / **$399/mo Founding Pro Growth** | **No (Strictly Unlimited)** | **Yes (<3s SMS + photo & ZIP + 10-min follow-up)** | **Instant urgent owner alert** | **Included free (zero surcharges)** | **No (Month-to-Month, 7-Day $0 Trial)** |
+| **CallLume (`calllume.com`)** | **$199/mo Core** / **$399/mo Founding Pro Growth** | **No (Strictly Unlimited)** | **Yes (<3s SMS + photo & ZIP + 10-min follow-up)** | **Instant urgent owner alert** | **Included free (zero surcharges)** | **No (Month-to-Month, 7-Day $0 Trial)** |
 | **Podium** | $500–$899+/mo with add-ons & seats | Blast & seat limits | Paid add-on modules | Requires setup | Paid add-on | **Yes (12-Month MSA §8.1)** |
 | **Sameday** | $449 (500 min) → $789 (1,000 min) → $1,125+ | **Yes (Minute caps)** | Voice triage | Standard routing | EN + ES (no Chinese summary) | Varies by tier |
 | **Smith.ai / Ruby** | $300 (30 calls) + $11.50/call overages | **Yes (Robocalls burn quota)** | +$1.50/call booking | Live transfer | **+$1.00/call Spanish surcharge** | 30-day notice |
@@ -33,7 +33,7 @@ Across **Phoenix ($6,800 avg replacement ticket)**, **Scottsdale ($7,600)**, **L
 - **Diagnostic & Replacement Price Guardrails:** Shares approved ballpark expectations (`$189–$690` for common emergency diagnostics, capacitor, or refrigerant repairs with diagnostic waived upon repair; `$6,200–$11,500` for high-SEER system replacements) without quoting risky flat numbers sight unseen.
 - **Immediate Safety Escalation:** Keywords such as `gas leak`, `smoke`, `sparking`, `burning smell`, or `carbon monoxide` bypass normal scheduling and fire an urgent alert straight to the on-call owner or lead tech.
 - **Unit Data Plate & Thermostat Photo Capture:** Invites homeowners to text a photo of the thermostat error or condenser model tag right in SMS so techs roll with the right capacitor or parts on the first trip.
-- **Post-Repair 5-Star Google Maps Flywheel ($699 Growth Tier):** Sends automated post-job review invites guiding happy homeowners to mention your city and service specialty (e.g., *"same-day emergency AC repair in Phoenix"*) plus custom `HVACBusiness` JSON-LD schema markup.
+- **Post-Repair 5-Star Google Maps Flywheel ($399/mo Founding Pro):** Sends automated post-job review invites guiding happy homeowners to mention your city and service specialty (e.g., *"same-day emergency AC repair in Phoenix"*) plus custom `HVACBusiness` JSON-LD schema markup.
 
 ---
 

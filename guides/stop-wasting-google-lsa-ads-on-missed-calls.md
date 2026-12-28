@@ -22,7 +22,7 @@
 | **Tire-Kickers & Price Shoppers** | You waste 2 hours returning calls or driving out blind | Requests **damage photos + ZIP code** via SMS and shares safe ballpark ranges (`$650–$1,850` spot roof fixes; `$189–$690` AC diagnostics) before booking |
 | **Dinner, Nights & Weekends** | Either you miss emergency revenue or interrupt family time | **24/7/365 coverage** escalates true safety hazards (gas leak, active flood, electrical smoke) and schedules non-emergencies straight onto tomorrow's calendar |
 | **Silent Callers Driving** | Warm lead forgets who they called | Automated **10-minute neighborhood follow-up** offering morning vs. afternoon slots recovers silent leads |
-| **Cost & Contract Risk** | Podium locks you into 12 months ($500–$899+/mo); Smith.ai bills $11.50/call overages on spam | **Flat $399/mo Core or $399/mo Founding Pro Growth**, strictly month-to-month, 7-day `$0` trial, zero per-call spam fees |
+| **Cost & Contract Risk** | Podium locks you into 12 months ($500–$899+/mo); Smith.ai bills $11.50/call overages on spam | **Flat $199/mo Core or $399/mo Founding Pro Growth**, strictly month-to-month, 7-day `$0` trial, zero per-call spam fees |
 
 ---
 

@@ -18,7 +18,7 @@
 
 | Platform | Monthly Cost | Annual Contract? | Keyword-Guided 5-Star Review SMS | Custom `LocalBusiness` JSON-LD Schema Pack | 24/7 Bilingual Missed-Call Text-Back & Booking |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume Growth (`calllume.com`)** | **$399/mo Founding Pro flat unlimited** (Core $399/mo without review/schema pack) | **No (Month-to-Month, 7-Day $0 Trial)** | **Yes (EN / ES / ZH post-job automation)** | **Yes (Tailored `RoofingContractor` / `HVACBusiness` / `Dentist` code pack)** | **Yes (<3s SMS + photo triage + 10-min follow-up)** |
+| **CallLume Growth (`calllume.com`)** | **$199/mo Founding Pro flat unlimited** (Core $399/mo without review/schema pack) | **No (Month-to-Month, 7-Day $0 Trial)** | **Yes (EN / ES / ZH post-job automation)** | **Yes (Tailored `RoofingContractor` / `HVACBusiness` / `Dentist` code pack)** | **Yes (<3s SMS + photo triage + 10-min follow-up)** |
 | **Podium** | $500–$899+/mo with add-ons & seats | **Yes (12-Month MSA §8.1)** | Generic review SMS | Not included | Paid add-on modules |
 | **NiceJob / Trophy Jar** | $9–$135/mo | No (Month-to-Month) | Standard review links | Not included | No 24/7 missed-call booking desk |
 | **Sameday / Smith.ai / Goodcall** | $79–$789+/mo (capped minutes/calls) | Varies | Not included | Not included | Call handling only |

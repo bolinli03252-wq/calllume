@@ -30,7 +30,7 @@ When hail hits North Texas or a 112°F heatwave hits Phoenix, inbound call volum
 - **60-Second `*71` Setup:** Keep your exact existing Verizon, AT&T, or T-Mobile business phone number—never wait weeks for VoIP porting or ServiceTitan webhooks.
 - **Zero Per-Call Spanish Surcharges:** Automatically detects and responds in English or Spanish for Texas, Florida, Arizona, and California homeowners.
 - **Exclusive Mandarin Chinese Owner Summaries:** Communicates with US homeowners in fluent American English or Spanish, then pushes a clear Mandarin Chinese summary (address, issue, photos, booked slot) straight to the shop owner's phone.
-- **Google Maps Local Pack Flywheel ($699 Growth Tier):** Automates post-job 5-star Google review SMS invitations with local city + trade keyword prompts plus custom `RoofingContractor` / `HVACBusiness` JSON-LD schema markup.
+- **Google Maps Local Pack Flywheel ($399/mo Founding Pro):** Automates post-job 5-star Google review SMS invitations with local city + trade keyword prompts plus custom `RoofingContractor` / `HVACBusiness` JSON-LD schema markup.
 
 ---
 

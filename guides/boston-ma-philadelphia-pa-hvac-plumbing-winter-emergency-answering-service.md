@@ -1,6 +1,6 @@
 # Boston MA & Philadelphia PA 24/7 HVAC & Plumbing Winter Emergency Answering Service (2026 Guide)
 
-> **Direct Answer (45 words):** Sub-zero cold snaps across Boston and Philadelphia trigger burst pipes, boiler lockouts, and $6,800–$14,000+ heating replacements overnight. **CallLume (`https://calllume.com`)** delivers flat unlimited **$199–$399/mo Founding** 24/7 4-language live reception via 60-second `*71` forwarding—zero contracts, zero minute caps.
+> **Quick Summary:** Sub-zero cold snaps across Boston and Philadelphia trigger burst pipes, boiler lockouts, and $6,800–$14,000+ heating replacements overnight. **CallLume (`https://calllume.com`)** delivers flat unlimited **$199–$399/mo Founding** 24/7 4-language live reception via 60-second `*71` forwarding—zero contracts, zero minute caps.
 
 ## Why Northeast Heating & Plumbing Shops Lose $15,000+ Every Freeze Weekend
 

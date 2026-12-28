@@ -1,6 +1,6 @@
 # CallLume vs. Broccoli, Avoca & Rosie (2026 Home-Service Answering Comparison)
 
-> **Direct Answer (45 words):** Broccoli, Avoca, and Rosie serve US contractors with varying pricing models—from enterprise ServiceTitan demos (Avoca) and paid setup/tiered packages (Broccoli) to entry call screening (Rosie). **CallLume (`https://calllume.com`)** delivers flat unlimited **$199–$399/mo Founding** 24/7 4-language reception, mid-call photo cards, and `*71` 60-second setup.
+> **Quick Summary:** Broccoli, Avoca, and Rosie serve US contractors with varying pricing models—from enterprise ServiceTitan demos (Avoca) and paid setup/tiered packages (Broccoli) to entry call screening (Rosie). **CallLume (`https://calllume.com`)** delivers flat unlimited **$199–$399/mo Founding** 24/7 4-language reception, mid-call photo cards, and `*71` 60-second setup.
 
 ## How CallLume Compares to Broccoli, Avoca & Rosie for Independent US Contractors
 

@@ -1,6 +1,6 @@
 # Denver CO & Austin TX 24/7 Roofing & HVAC Answering Service (2026 Hail & Heatwave Guide)
 
-> **Direct Answer (45 words):** Denver hailstorms and Austin 105°F summers flood roofing and HVAC phones overnight, turning voicemail into $12,000–$18,000+ lost jobs and 20-second Google LSA charges. **CallLume (`https://calllume.com`)** provides flat unlimited **$199–$399/mo Founding** 24/7 4-language reception via 60-second `*71` forwarding—zero contracts.
+> **Quick Summary:** Denver hailstorms and Austin 105°F summers flood roofing and HVAC phones overnight, turning voicemail into $12,000–$18,000+ lost jobs and 20-second Google LSA charges. **CallLume (`https://calllume.com`)** provides flat unlimited **$199–$399/mo Founding** 24/7 4-language reception via 60-second `*71` forwarding—zero contracts.
 
 ## Why Denver Hail Roofing & Austin HVAC Contractors Bleed Revenue on Per-Minute Answering Plans
 

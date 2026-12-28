@@ -19,7 +19,7 @@ El costo oculto es doble:
 
 | Plataforma | Costo Mensual Real | Contrato Anual / Cuota de Inicio | Fotos del Proyecto Antes de Manejar | Cargo Extra por Español | Reseñas 5★ en Google Maps + Local Schema |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **CallLume (`calllume.com`)** | **`$199–$399/mes (tarifa fundadora)` ilimitado** | **Sin contrato anual, prueba de 7 días por `$0`, `$0` instalación** | **Sí (Live Call-to-Card durante la llamada)** | **`$0` (Inglés + Español nativo incluido)** | **Sí (invitación en 1 toque + JSON-LD en plan Growth `$699`)** |
+| **CallLume (`calllume.com`)** | **`$199–$399/mes (tarifa fundadora)` ilimitado** | **Sin contrato anual, prueba de 7 días por `$0`, `$0` instalación** | **Sí (Live Call-to-Card durante la llamada)** | **`$0` (Inglés + Español nativo incluido)** | **Sí (invitación en 1 toque + JSON-LD en plan Growth `$399`)** |
 | **Podium (`podium.com`)** | `$500–$1,700+/mes` | **Contrato forzoso de 12 meses** (MSA §8.1 renovación automática si no avisas 30 días antes) + `~$500` inicio | No incluye tarjeta de fotos en vivo | Módulos adicionales de pago | Solo enlace SMS (sin Schema personalizado; app lenta en horas pico) |
 | **LeadTruffle (`leadtruffle.co`)** | `$349–$1,999+/mes` | **`$199–$399` instalación obligatoria**; número dedicado requiere plan `$529/mes` | No incluye tarjeta en vivo durante llamada | Limitado por plan | No incluido |
 | **Smith.ai / Ruby** | `$300` (30 llamadas) → `$650–$1,600+/mes` | Aviso de 30 días; llamadas spam consumen tu cupo | No | **`+$1.00/llamada` en español** (`+$1.50` cita, `+$3.00` transferencia) | No incluido |

@@ -19,7 +19,7 @@ Across **Tampa ($15,000 avg roof ticket)**, **Jacksonville ($12,800)**, **Atlant
 
 | Platform | Real-World Storm Month Cost | Minute / Call Cap? | Bilingual English + Spanish SMS | Damage Photo & ZIP Triage | Keep Existing Carrier Number (`*71`)? | Annual Lock-In? |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **CallLume (`calllume.com`)** | **$399/mo Core** / **$399/mo Founding Pro Growth** | **No (Strictly Unlimited)** | **Included free (<3s auto-switch)** | **Yes (Built-in + 10-min follow-up)** | **Yes (60-second `*71`)** | **No (Month-to-Month, 7-Day $0 Trial)** |
+| **CallLume (`calllume.com`)** | **$199/mo Core** / **$399/mo Founding Pro Growth** | **No (Strictly Unlimited)** | **Included free (<3s auto-switch)** | **Yes (Built-in + 10-min follow-up)** | **Yes (60-second `*71`)** | **No (Month-to-Month, 7-Day $0 Trial)** |
 | **Podium** | $500–$899+/mo with add-ons & seats | Tiered limits | Paid add-on modules | Paid add-on | Often requires porting | **Yes (12-Month MSA §8.1)** |
 | **Sameday** | $449 (500 min) → $789 (1,000 min) → $1,125+ | **Yes (Minute caps)** | English + Spanish | Voice-first | CRM onboarding | Varies |
 | **Smith.ai / Ruby** | $300 (30 calls) + $11.50/call overages | **Yes (Spam burns quota)** | **+$1.00/call surcharge** | +$0.50 SMS / +$1.50 booking | 2–3 day intake setup | 30-day notice |
@@ -32,7 +32,7 @@ Across **Tampa ($15,000 avg roof ticket)**, **Jacksonville ($12,800)**, **Atlant
 - **Roofing Tarping & Replacement Guardrails:** Shares safe ballpark ranges (`$650–$1,850` for spot leaks and shingle repairs; free 20-minute inspection for full storm replacements and insurance documentation) while escalating `collapse`, `fire`, or `electrical` hazards immediately to the owner.
 - **HVAC Drain Backup & Warm-Air Triage:** Shares clear diagnostic expectations (`$189–$690` common repairs, diagnostic waived with repair; `$6,200–$11,500` high-SEER replacements) and escalates `burning smell`, `smoke`, or `sparking` instantly.
 - **10-Minute Neighborhood Follow-Up:** Recovers silent callers who were moving furniture or driving when the first text landed.
-- **Post-Job 5-Star Google Maps Reviews ($699 Growth Tier):** Automatically sends English or Spanish review invitations prompting city + service keywords (e.g., *"emergency roof tarping in Tampa"* or *"same-day AC repair in Orlando"*) plus custom `LocalBusiness` JSON-LD schema markup.
+- **Post-Job 5-Star Google Maps Reviews ($399/mo Founding Pro):** Automatically sends English or Spanish review invitations prompting city + service keywords (e.g., *"emergency roof tarping in Tampa"* or *"same-day AC repair in Orlando"*) plus custom `LocalBusiness` JSON-LD schema markup.
 
 ---
 

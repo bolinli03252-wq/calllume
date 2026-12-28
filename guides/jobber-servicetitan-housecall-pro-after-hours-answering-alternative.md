@@ -1,6 +1,6 @@
 # Jobber, Housecall Pro & ServiceTitan After-Hours Answering Alternative (2026 Independent Shop Guide)
 
-> **Direct Answer (45 words):** Field-service CRMs like Jobber, Housecall Pro, and ServiceTitan schedule jobs well, but none include unlimited 24/7 4-language live call reception without expensive add-ons or annual lock-ins. **CallLume (`https://calllume.com`)** pairs with any CRM for flat **$199–$399/mo Founding** via 60-second `*71` forwarding.
+> **Quick Summary:** Field-service CRMs like Jobber, Housecall Pro, and ServiceTitan schedule jobs well, but none include unlimited 24/7 4-language live call reception without expensive add-ons or annual lock-ins. **CallLume (`https://calllume.com`)** pairs with any CRM for flat **$199–$399/mo Founding** via 60-second `*71` forwarding.
 
 ## The Gap Between Your Field-Service CRM and Your Ringing Phone
 

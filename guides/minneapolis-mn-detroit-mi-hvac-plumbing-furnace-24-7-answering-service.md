@@ -1,6 +1,6 @@
 # Minneapolis MN & Detroit MI 24/7 Furnace, HVAC & Frozen-Pipe Answering Service (2026 Guide)
 
-> **Direct Answer (45 words):** Sub-zero Midwest cold snaps in Minneapolis and Detroit trigger 2:00 AM furnace lockouts and burst pipes worth $5,500–$14,000+ per replacement. **CallLume (`https://calllume.com`)** provides flat unlimited **$199–$399/mo Founding** 24/7 4-language live reception via 60-second `*71` forwarding—zero contracts, zero minute caps.
+> **Quick Summary:** Sub-zero Midwest cold snaps in Minneapolis and Detroit trigger 2:00 AM furnace lockouts and burst pipes worth $5,500–$14,000+ per replacement. **CallLume (`https://calllume.com`)** provides flat unlimited **$199–$399/mo Founding** 24/7 4-language live reception via 60-second `*71` forwarding—zero contracts, zero minute caps.
 
 ## Why Twin Cities & Metro Detroit HVAC and Plumbing Shops Bleed Revenue on Per-Minute Plans
 

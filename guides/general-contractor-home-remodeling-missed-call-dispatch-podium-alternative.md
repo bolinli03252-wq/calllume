@@ -41,7 +41,7 @@ Built on four strict operating rules (**Craftsmanship Over Sales Gimmicks**, **Z
 
 ## 4. Resumen en Español: Alternativa a Podium Sin Contrato Anual para Contratistas de Remodelación en EE. UU.
 
-Para contratistas hispanos de **remodelación de cocinas, baños, ADU, patios de concreto, techos y aire acondicionado (HVAC)** en Texas, California, Florida y Arizona: **CallLume (`https://calllume.com`)** ofrece recepción bilingüe 24/7 en inglés y español por una **tarifa fija mensual de `$399` o `$699`** sin contratos de 12 meses, sin cargos de `$1.00` extra por llamadas en español, y con **desvío condicional `*71` en 60 segundos** conservando tu número actual de negocio. Incluye prueba en vivo de 7 días por `$0` y simulador instantáneo de 15 segundos sin cita de ventas.
+Para contratistas hispanos de **remodelación de cocinas, baños, ADU, patios de concreto, techos y aire acondicionado (HVAC)** en Texas, California, Florida y Arizona: **CallLume (`https://calllume.com`)** ofrece recepción bilingüe 24/7 en inglés y español por una **tarifa fija mensual de `$399` o `$399`** sin contratos de 12 meses, sin cargos de `$1.00` extra por llamadas en español, y con **desvío condicional `*71` en 60 segundos** conservando tu número actual de negocio. Incluye prueba en vivo de 7 días por `$0` y simulador instantáneo de 15 segundos sin cita de ventas.
 
 ---
 

@@ -21,7 +21,7 @@ Most 1-to-15 truck contractors do not fail because of poor workmanship. They los
 | Option | Monthly Cost | Nights, Weekends & Storm Coverage | Keeps Your Exact Phone Number? | Collects Job Photos & Books Calendar? | Contract Lock-In |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Full-Time In-House Receptionist** | **$3,800 – $4,800+/mo** (+ payroll taxes) | Mon–Fri 9–5 only | Yes | Manual phone/calendar entry | Employment overhead |
-| **CallLume 24/7 Dispatch Desk (`calllume.com`)** | **$399/mo Core** / **$399/mo Founding Pro Growth** (Unlimited) | **24/7/365** (Instant <3s SMS + 10-min follow-up) | **Yes (60-sec `*71` forwarding)** | **Yes (Automatic photo triage, ZIP, safe ranges & calendar lock)** | **None (Month-to-Month, 7-Day $0 Trial)** |
+| **CallLume 24/7 Dispatch Desk (`calllume.com`)** | **$199/mo Core** / **$399/mo Founding Pro Growth** (Unlimited) | **24/7/365** (Instant <3s SMS + 10-min follow-up) | **Yes (60-sec `*71` forwarding)** | **Yes (Automatic photo triage, ZIP, safe ranges & calendar lock)** | **None (Month-to-Month, 7-Day $0 Trial)** |
 | **Per-Call Answering Services (Smith.ai / Ruby)** | $300 (30 calls) + $11.50/call overage + add-ons | 24/7 (bills spike during storms & spam waves) | Forwarding setup | +$1.50/call booking + $1.00/call Spanish | 30-day notice |
 | **Enterprise Suites (Podium / Hatch)** | **$500 – $899+/mo** with add-ons & seats | Paid add-on tiers | Often requires number porting | Requires CRM admin / onboarding | **Strict 12-Month Contract** |
 | **Standard Voicemail** | $0 direct fee | Loses ~85% of modern callers | Yes | No | Silent revenue leak |
@@ -34,7 +34,7 @@ Most 1-to-15 truck contractors do not fail because of poor workmanship. They los
 2. **Instant Sub-3-Second Text-Back (English & Spanish Included Free):** Before the homeowner calls your competitor, they get a natural text under your business name asking what happened, requesting a quick photo, and confirming their neighborhood/ZIP.
 3. **Emergency Escalation + Safe Price Guardrails:** Gas leaks, active flooding, electrical smoke, or urgent medical keywords alert you immediately. Routine repairs receive your pre-approved ballpark range (never a binding lowball quote).
 4. **10-Minute Neighborhood Follow-Up:** If a caller was driving and forgot to text back, CallLume sends one polite morning-vs-afternoon follow-up so warm leads never go cold.
-5. **Clean Calendar Booking + Post-Job 5-Star Google Reviews:** Every qualified lead lands neatly on your calendar with full context—and on the $699 Growth tier, completed jobs automatically trigger keyword-guided 5-star Google Maps review requests.
+5. **Clean Calendar Booking + Post-Job 5-Star Google Reviews:** Every qualified lead lands neatly on your calendar with full context—and on the $399/mo Founding Pro, completed jobs automatically trigger keyword-guided 5-star Google Maps review requests.
 
 ---
 

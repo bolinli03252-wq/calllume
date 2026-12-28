@@ -9,7 +9,7 @@
 Podium built a $3B software business around local messaging and reviews, but independent 1–20 truck shops consistently report four structural friction points on Reddit (`r/smallbusiness`, `r/Roofing`, `r/HVAC`), G2, and the BBB:
 
 1. **Strict 12-Month Lock-In & 30-Day Auto-Renewal Clause (MSA §8.1):** Missing the 30-day advance written notice window before your annual renewal date locks your business in for another full year.
-2. **Real-World Stacked Billing ($500–$899+/mo):** Base Core ($399/mo) and Pro ($599/mo) tiers often require paid industry dispatch add-ons (+$99–$399/mo), extra user seats (+$25–$30/seat), and carrier 10DLC fees.
+2. **Real-World Stacked Billing ($500–$899+/mo):** Base Core ($199/mo) and Pro ($599/mo) tiers often require paid industry dispatch add-ons (+$99–$399/mo), extra user seats (+$25–$30/seat), and carrier 10DLC fees.
 3. **Number Porting Friction:** Porting your primary Google Business Profile phone number into a vendor's VoIP dashboard creates cancellation headaches and downtime risk when you switch providers.
 4. **No Native Mandarin Chinese Owner Translation Loop:** Bilingual immigrant contractors and clinic owners who want fluent US English/Spanish homeowner handling paired with instant Chinese summaries receive zero native support.
 

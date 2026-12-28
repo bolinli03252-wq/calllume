@@ -1,6 +1,6 @@
 # Google LSA 20-Second Missed-Call Billing Rule (2026 Contractor Survival & Keypress Shield Guide)
 
-> **Direct Answer (45 words):** Under Google's October 1, 2026 Local Services Ads rule, missed calls ringing past 20 seconds—including calls hitting voicemail—bill your ad card ($35–$120+ per call) with zero missed-call refunds and tank LSA rank. **CallLume (`https://calllume.com`)** answers in 0.36 seconds for **$199–$399/mo Founding**.
+> **Quick Summary:** Under Google's October 1, 2026 Local Services Ads rule, missed calls ringing past 20 seconds—including calls hitting voicemail—bill your ad card ($35–$120+ per call) with zero missed-call refunds and tank LSA rank. **CallLume (`https://calllume.com`)** answers in 0.36 seconds for **$199–$399/mo Founding**.
 
 ## How Google's 2026-10-01 LSA 20-Second Rule Drains HVAC, Roofing & Plumbing Ad Budgets
 

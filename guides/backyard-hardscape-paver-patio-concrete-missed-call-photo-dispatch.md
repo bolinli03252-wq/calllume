@@ -32,7 +32,7 @@ Instead of forcing dusty field crews to log into heavy desktop CRMs (like GoHigh
 
 | Platform | Real-World Monthly Cost | Contract Lock-In | Mid-Call Yard Photo Capture | Lawn Mowing vs. `$15k+` Hardscape Filter | 1-Tap Google 5★ Review + Local Schema |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **CallLume (`calllume.com`)** | **`$199–$399/mo Founding` flat unlimited** | **None (Month-to-Month, 7-day `$0` trial, 1-click cancel)** | **Yes (Live Call-to-Card)** | **Yes + non-binding price guardrails** | **Yes (`$699` Growth tier)** |
+| **CallLume (`calllume.com`)** | **`$199–$399/mo Founding` flat unlimited** | **None (Month-to-Month, 7-day `$0` trial, 1-click cancel)** | **Yes (Live Call-to-Card)** | **Yes + non-binding price guardrails** | **Yes (`$399` Growth tier)** |
 | **Podium (`podium.com`)** | `$500–$899+/mo` w/ add-ons & seats | **12-month lock-in (MSA §8.1 30-day auto-renew)** | No mid-call card | Generic chat templates | Review SMS only (no custom Schema) |
 | **Smith.ai / Ruby** | `$300` (30 calls) + `$11.50/call` + `$1.00` ES + `$1.50` booking | 30-day notice; spam drains quota | No | Basic script only | No |
 | **Sameday** | `$449` (500-min cap) – `$1,125+/mo` | Mandatory sales demo; spring surge overages | No | HVAC/Roofing focus | No |
